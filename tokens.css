@@ -39,20 +39,20 @@
   --color-key-edge: oklch(80% 0.016 254);
 
   /* Typography */
-  --font-display: "Familjen Grotesk", system-ui, -apple-system, sans-serif;
-  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Computer Modern Serif", Georgia, "Times New Roman", serif;
+  --font-body: "Computer Modern Serif", Georgia, "Times New Roman", serif;
   --font-outlier: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --tracking-display: -0.028em;
-  --display-weight: 600;
+  --tracking-display: -0.01em;
+  --display-weight: 700;
 
   /* Type scale */
   --text-display: clamp(2.6rem, 4.8vw, 4.5rem);
   --text-display-s: clamp(2.1rem, 3.6vw, 3.25rem);
   --text-section: clamp(1.9rem, 2.8vw, 2.75rem);
-  --text-title: 1.45rem;
-  --text-lead: 1.2rem;
-  --text-md: 1rem;
-  --text-sm: 0.875rem;
+  --text-title: 1.55rem;
+  --text-lead: 1.3rem;
+  --text-md: 1.125rem;
+  --text-sm: 0.95rem;
 
   /* Spacing scale */
   --space-3xs: 2px;

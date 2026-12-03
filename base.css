@@ -1,12 +1,15 @@
 /* Hallmark Floor base rules */
-html,
+html {
+  overflow-x: clip;
+}
+
 body {
   overflow-x: clip;
   background-color: var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-body);
   font-size: var(--text-md);
-  line-height: 1.6;
+  line-height: 1.65;
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
 }
@@ -39,7 +42,14 @@ h3 {
 
 p {
   text-wrap: pretty;
-  max-width: 65ch;
+}
+
+/* Center videos like figures */
+video {
+  display: block;
+  margin-inline: auto;
+  max-width: 100%;
+  height: auto;
 }
 
 /* Instant, high-contrast focus ring on every interactive element */

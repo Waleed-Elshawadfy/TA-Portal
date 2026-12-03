@@ -1,0 +1,6 @@
+# This file records the segment order used by Manim.
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/2026-2027/fall/test_course/tutorials/assets/media/videos/animations/1080p60/partial_movie_files/phase/09602923b6e7bfe56ec029e4e2610338901c5ea084ea4cd4097f40579f48a96a.mp4'
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/2026-2027/fall/test_course/tutorials/assets/media/videos/animations/1080p60/partial_movie_files/phase/f08176920528fa1084d3a66acf8a63f295763c70518c0c4ad67f7fba984a2873.mp4'
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/2026-2027/fall/test_course/tutorials/assets/media/videos/animations/1080p60/partial_movie_files/phase/44c4b1e92be52883c0ba942a089383660faa12b350eddd0875cffd5ac3620047.mp4'
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/2026-2027/fall/test_course/tutorials/assets/media/videos/animations/1080p60/partial_movie_files/phase/622b2f832a983c42be1d56d8d1c0d46dd02e5ee5dc67f77a65e30c18e4ee39be.mp4'
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/2026-2027/fall/test_course/tutorials/assets/media/videos/animations/1080p60/partial_movie_files/phase/448046e6a234e606164684b3abe9c88c5960584fdccbef4813eceaec6651a5a5.mp4'

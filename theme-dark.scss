@@ -1,8 +1,9 @@
 /*-- scss:defaults --*/
-$font-family-sans-serif: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+$font-family-sans-serif: "Computer Modern Serif", Georgia, "Times New Roman", serif;
 $font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-$headings-font-family: "Familjen Grotesk", system-ui, -apple-system, sans-serif;
-$headings-font-weight: 600;
+$font-size-base: 1.125rem;
+$headings-font-family: "Computer Modern Serif", Georgia, "Times New Roman", serif;
+$headings-font-weight: 700;
 $body-bg: #121926;
 $body-color: #e4eaf3;
 $primary: #6b93ff;
@@ -19,5 +20,5 @@ $border-radius: 8px;
 /*-- scss:rules --*/
 h1, h2, h3, h4 {
   font-family: $headings-font-family;
-  letter-spacing: -0.028em;
+  letter-spacing: -0.01em;
 }

@@ -201,5 +201,50 @@
       "Home",
       "Archive"
     ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/tutorials/t01-Bode_Plot_intro.html",
+    "href": "2026-2027/fall/test_course/tutorials/t01-Bode_Plot_intro.html",
+    "title": "Tutorial 1: What is Bode Plot",
+    "section": "",
+    "text": "Bode plot simply shows the relation between the transfer function of a system (gain and phase) vs frequency.\nAn example of a Bode plot is shown in Figure 1. This Bode Plot shows the gain and phase relationship of an op-amp with respect to frequency.\n\n\n\n\n\n\nFigure 1: Bode Plot Example\n\n\n\nFigure 1 is considered to be two plots, not just one.In Video 1,The gain plot is in decibels (dB) on the left y-axis (orange), and the phase plot is in degrees on the right y-axis (blue). The x-axis is the frequency on a logarithmic scale.\n\n\n\n\n    \n\n\n\nVideo 1: Gain and Phase plots overlaid\n\n\n\nBefore we go into the details of the Bode plot, let’s first understand the concept of Gain and Phase.",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses",
+      "Tutorials",
+      "Tutorial 1: What is Bode Plot"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/tutorials/t01-Bode_Plot_intro.html#what-is-a-bode-plot",
+    "href": "2026-2027/fall/test_course/tutorials/t01-Bode_Plot_intro.html#what-is-a-bode-plot",
+    "title": "Tutorial 1: What is Bode Plot",
+    "section": "",
+    "text": "Bode plot simply shows the relation between the transfer function of a system (gain and phase) vs frequency.\nAn example of a Bode plot is shown in Figure 1. This Bode Plot shows the gain and phase relationship of an op-amp with respect to frequency.\n\n\n\n\n\n\nFigure 1: Bode Plot Example\n\n\n\nFigure 1 is considered to be two plots, not just one.In Video 1,The gain plot is in decibels (dB) on the left y-axis (orange), and the phase plot is in degrees on the right y-axis (blue). The x-axis is the frequency on a logarithmic scale.\n\n\n\n\n    \n\n\n\nVideo 1: Gain and Phase plots overlaid\n\n\n\nBefore we go into the details of the Bode plot, let’s first understand the concept of Gain and Phase.",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses",
+      "Tutorials",
+      "Tutorial 1: What is Bode Plot"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/tutorials/t01-Bode_Plot_intro.html#gain-and-phase",
+    "href": "2026-2027/fall/test_course/tutorials/t01-Bode_Plot_intro.html#gain-and-phase",
+    "title": "Tutorial 1: What is Bode Plot",
+    "section": "Gain and Phase",
+    "text": "Gain and Phase\n\nGain\nGain describes the increase or decrease in the amplitude of a signal Video 2. So it’s a ratio of two quantities. In a system, gain is the ratio of the output signal to the input signal. The gain is usually expressed in decibels (dB) and is calculated as follows:\n G_{dB} = 20 \\log_{10} \\left( \\frac{A_g}{A_o} \\right) \nWhere A_g is the amplitude of the output signal after amplification and A_o is the amplitude of the input signal. A gain of 0 dB means that the output signal has the same amplitude as the input signal. A gain of 20 dB means the output signal has an amplitude 10 times greater than the input signal. A gain of -20 dB means the output signal has an amplitude 10 times smaller than the input signal.\n\n\n\n\n    \n\n\n\nVideo 2: Gain: amplitude ratio",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses",
+      "Tutorials",
+      "Tutorial 1: What is Bode Plot"
+    ]
   }
 ]

@@ -100,4 +100,11 @@ execute:
   warning: false
   message: false
 
+crossref:
+  custom:
+    - kind: float
+      key: vid
+      reference-prefix: Video
+      caption-prefix: Video
+
 jupyter: python3
