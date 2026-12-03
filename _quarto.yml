@@ -5,7 +5,7 @@
 # ─────────────────────────────────────────────────────────────────────────────
 project:
   type: website
-  output-dir: _site
+  output-dir: docs
   # Non-page files that must be copied to the website (videos, handouts, ...).
   resources:
     - "assets/**"
