@@ -1,0 +1,20 @@
+[
+  {
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/2026-2027/spring/test_course/index.html",
+    "items": [
+      "/2026-2027/spring/test_course/tutorials/t01-example.html",
+      "/2026-2027/spring/test_course/assignments/a01-example.html"
+    ]
+  },
+  {
+    "listing": "/2026-2027/spring/index.html",
+    "items": [
+      "/2026-2027/spring/test_course/animations/index.html",
+      "/2026-2027/spring/test_course/index.html"
+    ]
+  }
+]

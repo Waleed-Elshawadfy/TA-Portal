@@ -1,0 +1,102 @@
+---
+pagetitle: "Waleed Elshawadfy | TA Portal"
+description: "Tutorials, assignments for my courses."
+toc: false
+sidebar: false
+page-layout: full
+title-block-banner: false
+listing:
+  id: current-courses
+  contents: "2026-2027/spring/*/index.qmd"
+  type: grid
+  grid-columns: 3
+  image-height: 170px
+  max-description-length: 120
+  fields: [image, title, subtitle, description]
+  sort: "title asc"
+  sort-ui: false
+  filter-ui: false
+---
+
+::::: home
+::::: hero
+:::: hero-text
+# {{< var name >}}
+
+::: role
+{{< var role >}}, {{< var university >}}
+:::
+
+Tutorials and assignmnets for the courses I teach.
+
+::: hero-actions
+[Current year material](2026-2027/index.qmd){.btn .btn-hero}
+[Archive](archive/index.qmd){.btn}
+[Contact me](#contact){.btn}
+:::
+::::
+:::::
+
+
+
+:::: home-section
+## Quick Access to current courses {#current}
+:::{#current-courses}
+:::
+::::
+
+
+
+:::: home-section
+:::: about-lead
+## About me {#about}
+
+I'm Waleed Elshawadfy Abdallah, a 2025 Electronics and Communications Engineering graduate. I currently work as a Teaching Assistant at the Faculty of Engineering, Zagazig University.
+::::
+::::
+
+
+:::: home-section
+## Contact {#contact}
+
+::::: contact-grid
+:::: contact-item
+::: label
+Email
+:::
+
+[waleedalshawadfy@gmail.com](mailto:waleedalshawadfy@gmail.com)
+::::
+
+:::: contact-item
+::: label
+Whatsapp
+:::
+
+[01558849599](https://wa.me/201558849599)
+::::
+
+
+
+
+:::: contact-item
+::: label
+Office
+:::
+
+{{< var office >}}
+::::
+
+:::: contact-item
+::: label
+Office hours
+:::
+
+{{< var office_hours >}}
+::::
+
+:::::
+*You're very welcome* to contact me whether you have a quick question or just want to talk through something from class, please don't hesitate to reach out.  
+::::
+
+:::::

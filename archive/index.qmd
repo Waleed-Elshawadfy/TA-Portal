@@ -1,0 +1,31 @@
+---
+title: "Archive"
+subtitle: "Previous academic years"
+description: "Material from past years, kept for revision."
+toc: false
+---
+
+Past editions of my courses. The material is exactly as it was taught that
+year, so dates and grading details may differ from the current year.
+
+::::: access-grid
+:::: access-card
+::: status-label
+Archived
+:::
+N/A
+<!-- 
+### 2025–2026
+
+Fall and spring semesters.
+
+[Open 2025–2026](2025-2026/index.qmd){.btn} -->
+::::
+:::::
+
+<!-- :::{.callout-tip collapse="true" appearance="minimal"}
+## Archiving a year at the end of the year
+Move the whole year folder (for example `2026-2027/`) into `archive/`, add a
+card for it above, and create the new year's folder. Step-by-step instructions
+are in the README under "New academic year".
+::: -->

@@ -1,0 +1,9 @@
+---
+title: "Page not found"
+toc: false
+sidebar: false
+---
+
+That page does not exist (or has moved to the archive).
+Go back to the [home page](index.qmd), the [current year](2026-2027/index.qmd)
+or the [archive](archive/index.qmd).

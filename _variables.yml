@@ -1,0 +1,9 @@
+# Used in pages with  {{< var name >}}  - change once, updates everywhere.
+name: "Waleed Elshawadfy"
+role: "Teaching Assistant, ECE Departement"
+university: "Zagazig University"
+department: "Department of Electrical & Computer Engineering"
+email: "waleedalshawadfy@gmail.com"
+office: ""
+office_hours: ""
+current_year: "2026-2027"

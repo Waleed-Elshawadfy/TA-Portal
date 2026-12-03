@@ -1,0 +1,33 @@
+---
+title: "Academic year 2026–2027"
+subtitle: "Current year"
+description: "Fall and spring semesters."
+toc: false
+---
+
+Each year has two semesters, and each semester has the courses I am teaching
+in it, from first-year ECE up to fourth-year electives, plus service courses
+for other majors. Pick a semester to see its courses.
+
+::::: access-grid
+
+:::: {.access-card .current}
+
+
+### Fall semester
+N/A
+::::
+
+:::: access-card
+::: status-label
+Current Semester
+:::
+
+### Spring semester
+
+February to June Courses
+
+[Open spring page](spring/index.qmd){.btn}
+::::
+
+:::::

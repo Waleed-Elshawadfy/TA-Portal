@@ -1,0 +1,103 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  TA PORTAL - site configuration
+#  Requires Quarto >= 1.5   (https://quarto.org/docs/get-started/)
+#  Preview:  quarto preview        Build:  quarto render
+# ─────────────────────────────────────────────────────────────────────────────
+project:
+  type: website
+  output-dir: _site
+  # Non-page files that must be copied to the website (videos, handouts, ...).
+  resources:
+    - "assets/**"
+    - "**/*.mp4"
+    - "**/*.pdf"
+    - "**/*.zip"
+    - "**/*.csv"
+    - "**/downloads/**"
+
+website:
+  title: "TA Portal"                       
+  favicon: assets/favicon.svg
+  page-navigation: true
+  back-to-top-navigation: true
+  bread-crumbs: true
+  search:
+    location: navbar
+    type: overlay
+
+  navbar:
+    logo: assets/logo.svg
+    title: "TA Portal"                     
+    pinned: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      # ── EDIT HERE at the start of every academic year ──────────────────────
+      - text: "Current Year"
+        href: 2026-2027/index.qmd
+      - text: "Archive"
+        href: archive/index.qmd
+      - text: "Contact"
+        href: index.qmd#contact
+    tools:
+      - icon: envelope
+        href: mailto:waleedalshawadfy@gmail.com     #
+        text: "Email me"
+
+  # One docked sidebar, generated automatically from the folder structure.
+  # Folders become collapsible sections; files are sorted by file name,
+  # so prefix tutorials/assignments with t01-, t02-, a01-, ...
+  sidebar:
+    style: docked
+    contents: auto
+    collapse-level: 1
+    search: false
+
+  page-footer:
+    border: false
+    left: "© 2026 Waleed Elshawadfy"             
+    center: "ECE Department, Zagazig University"   
+    # right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
+    css:
+      - tokens.css
+      - base.css
+      - styles.css
+    include-in-header: _includes/head.html
+    title-block-banner: true
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    html-math-method: katex                # fast, handles all the math used here
+    highlight-style: github
+    code-copy: true
+    code-overflow: wrap
+    code-tools: true
+    code-line-numbers: false
+    fig-format: svg                        # crisp Matplotlib plots
+    fig-align: center
+    fig-responsive: true
+    lightbox: true                         # click any figure to zoom
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-icon: false
+    link-external-newwindow: true
+    footnotes-hover: true
+    grid:
+      sidebar-width: 270px
+      body-width: 860px
+      margin-width: 250px
+      gutter-width: 2rem
+
+execute:
+  freeze: auto        # code only re-runs when a document changes (keeps builds fast)
+  echo: true
+  warning: false
+  message: false
+
+jupyter: python3

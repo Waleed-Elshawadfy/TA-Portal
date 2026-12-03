@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$headings-font-family: "Familjen Grotesk", system-ui, -apple-system, sans-serif;
+$headings-font-weight: 600;
+$body-bg: #f8fafd;
+$body-color: #172033;
+$primary: #2952e3;
+$link-color: #2952e3;
+$link-decoration: underline;
+$link-hover-decoration: underline;
+$code-color: #2142b8;
+$code-bg: #eef2f9;
+$navbar-bg: #f8fafd;
+$navbar-fg: #172033;
+$navbar-hl: #2952e3;
+$border-radius: 8px;
+
+/*-- scss:rules --*/
+h1, h2, h3, h4 {
+  font-family: $headings-font-family;
+  letter-spacing: -0.028em;
+}

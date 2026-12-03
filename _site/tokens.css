@@ -1,0 +1,127 @@
+/* Cobalt design tokens — OKLCH palette, type scale, spacing scale, surfaces */
+:root {
+  /* Paper & ink */
+  --color-paper: oklch(98.6% 0.005 250);
+  --color-paper-2: oklch(96.2% 0.008 252);
+  --color-paper-3: oklch(93% 0.011 252);
+  --color-ink: oklch(21% 0.028 262);
+  --color-ink-2: oklch(36% 0.022 260);
+  --color-muted: oklch(48% 0.018 258);
+  --color-rule: oklch(90% 0.009 252);
+  --color-rule-2: oklch(83% 0.012 252);
+
+  /* Graphite (dark code & signal surface) */
+  --color-graphite: oklch(21% 0.024 262);
+  --color-graphite-2: oklch(26.5% 0.026 262);
+  --color-graphite-ink: oklch(93% 0.010 250);
+  --color-graphite-muted: oklch(69% 0.022 256);
+
+  /* Electric cobalt signal */
+  --color-accent: oklch(52% 0.19 258);
+  --color-accent-2: oklch(76% 0.13 254);
+  --color-accent-wash: oklch(95% 0.028 256);
+  --color-accent-ink: oklch(98.6% 0.005 250);
+  --color-focus: oklch(52% 0.19 258);
+  --color-accent-deep: oklch(43% 0.20 262);
+  --color-accent-edge: oklch(39% 0.16 260);
+
+  /* Field glyph ramps */
+  --color-glyph-1: oklch(89% 0.025 254);
+  --color-glyph-2: oklch(81% 0.045 255);
+  --color-glyph-3: oklch(70% 0.085 256);
+  --color-glyph-4: oklch(60% 0.13 257);
+  --color-graphite-glyph-1: oklch(33% 0.03 262);
+  --color-graphite-glyph-2: oklch(43% 0.06 260);
+  --color-graphite-glyph-3: oklch(56% 0.12 258);
+
+  /* Keycap surfaces */
+  --color-key-face: oklch(99.4% 0.003 250);
+  --color-key-edge: oklch(80% 0.016 254);
+
+  /* Typography */
+  --font-display: "Familjen Grotesk", system-ui, -apple-system, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-outlier: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --tracking-display: -0.028em;
+  --display-weight: 600;
+
+  /* Type scale */
+  --text-display: clamp(2.6rem, 4.8vw, 4.5rem);
+  --text-display-s: clamp(2.1rem, 3.6vw, 3.25rem);
+  --text-section: clamp(1.9rem, 2.8vw, 2.75rem);
+  --text-title: 1.45rem;
+  --text-lead: 1.2rem;
+  --text-md: 1rem;
+  --text-sm: 0.875rem;
+
+  /* Spacing scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --section-gap-s: clamp(4rem, 7vw, 7.5rem);
+  --section-gap: clamp(5rem, 8.5vw, 9rem);
+
+  /* Layout */
+  --container: 1440px;
+  --gutter: clamp(1.25rem, 4.4vw, 4rem);
+  --gap-columns: 2rem;
+
+  /* Radii & cuts */
+  --radius-card: 8px;
+  --radius-input: 6px;
+  --cut: 8px;
+  --cut-l: 16px;
+  --rule-hair: 1px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 2px oklch(21% 0.028 262 / 0.06);
+  --shadow-key: 0 3px 0 0 var(--color-key-edge), 0 6px 8px -4px oklch(21% 0.028 262 / 0.24), inset 0 1px 0 oklch(100% 0 0 / 0.9);
+  --shadow-key-accent: 0 3px 0 0 var(--color-accent-edge), 0 6px 8px -4px oklch(30% 0.12 260 / 0.42), inset 0 1px 0 oklch(100% 0 0 / 0.22);
+  --shadow-key-press: inset 0 1px 2px oklch(21% 0.028 262 / 0.14);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in: cubic-bezier(0.64, 0, 0.78, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+}
+
+/* Dark mode derived from Cobalt graphite surfaces */
+body.quarto-dark {
+  --color-paper: oklch(17% 0.022 262);
+  --color-paper-2: oklch(21% 0.024 262);
+  --color-paper-3: oklch(26% 0.026 262);
+  --color-ink: oklch(93% 0.010 250);
+  --color-ink-2: oklch(80% 0.015 254);
+  --color-muted: oklch(68% 0.020 256);
+  --color-rule: oklch(30% 0.024 262);
+  --color-rule-2: oklch(38% 0.026 260);
+  --color-accent: oklch(68% 0.15 256);
+  --color-accent-wash: oklch(26% 0.045 260);
+  --color-accent-ink: oklch(17% 0.022 262);
+  --color-focus: oklch(76% 0.13 254);
+  --color-accent-edge: oklch(48% 0.15 260);
+  --color-key-face: oklch(24% 0.025 262);
+  --color-key-edge: oklch(13% 0.02 262);
+  --shadow-key: 0 3px 0 0 var(--color-key-edge), 0 6px 8px -4px oklch(10% 0.02 262 / 0.5), inset 0 1px 0 oklch(100% 0 0 / 0.08);
+}

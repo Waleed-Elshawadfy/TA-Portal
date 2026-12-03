@@ -1,0 +1,12 @@
+{
+  "hash": "851ab499acf745c3abd064047722101b",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"Tutorial 1: Topic\"\ndescription: \"One-line summary shown in the course page list.\"\ndate: 2026-09-15            # also sets the order in the list\ncategories: [Topic, Python]\n---\n\n## Equations\n\nInline math like $V = IR$, display math with a number you can cite:\n\n$$\n\\frac{V_o}{V_i}(s) = \\frac{1}{1 + sRC}\n$$ {#eq-tf}\n\nRefer to it as @eq-tf.\n\n## A schematic\n\nDraw it in `_tools/make_figures.py`, run the script, then include the SVG:\n\n```markdown\n![Caption.](figures/my-circuit.svg){#fig-my fig-alt=\"Describe the circuit for screen readers.\"}\n```\n\n## Runnable code\n\n::: {#b60a5478 .cell execution_count=1}\n``` {.python .cell-code}\nimport numpy as np\nf = np.logspace(1, 5, 5)\nprint(f)\n```\n\n::: {.cell-output .cell-output-stdout}\n```\n[1.e+01 1.e+02 1.e+03 1.e+04 1.e+05]\n```\n:::\n:::\n\n\n::: {.callout-tip}\n## Callouts\nUse `callout-note`, `callout-tip`, `callout-warning`, `callout-important`.\nAdd `collapse=\"true\"` to hide the content until clicked (good for solutions).\n:::\n\n",
+    "supporting": [
+      "t01-example_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}
