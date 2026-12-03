@@ -120,7 +120,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/dreampulse/computer-modern-web-font@master/fonts.css">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<meta name="theme-color" content="#f7f9fc">
+
+<!-- ── Icons ────────────────────────────────────────────────────────────────
+     website.favicon in _quarto.yml emits the SVG <link rel="icon"> for every
+     page; the two PNGs below are the raster fallback, and the 180×180 is the
+     iOS home-screen / bookmark icon (Quarto copies assets/** automatically). -->
+<link rel="icon" type="image/png" sizes="32x32" href="../../../../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../../../../assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../../assets/apple-touch-icon.png">
+
+<!-- Browser chrome colour, matched to the light / dark page backgrounds -->
+<meta name="theme-color" content="#f8fafd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121926" media="(prefers-color-scheme: dark)">
+
 
 
 <link rel="stylesheet" href="../../../../tokens.css">

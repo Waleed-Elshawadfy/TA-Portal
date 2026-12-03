@@ -171,8 +171,11 @@ main .btn.btn-primary:hover {
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-sm);
+  gap: var(--space-md) var(--space-sm);
   align-items: center;
+}
+.hero-actions > p {
+  display: contents;
 }
 
 /* ── Hero Signature: Graphite ASCII Oscilloscope Field ───────────────── */
@@ -185,6 +188,16 @@ main .btn.btn-primary:hover {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+}
+.cobalt-scope p,
+.cobalt-scope figure {
+  margin: 0;
+}
+.cobalt-scope img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
 }
 .cobalt-scope-bar {
   display: flex;

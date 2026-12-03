@@ -35,6 +35,22 @@ Tutorials and assignmnets for the courses I teach.
 [Contact me](#contact){.btn}
 :::
 ::::
+
+<!-- :::: {.cut .graphite .cobalt-scope} -->
+<!-- ::: cobalt-scope-bar
+[CH1 · RC STEP RESPONSE]{.cobalt-scope-title}
+[τ = RC]{.cobalt-scope-title}
+::: 
+-->
+
+![](assets/hero-rotating.svg){fig-alt="RC step response oscilloscope trace"}
+
+<!-- ::: cobalt-scope-foot
+[v(t) = V_s (1 − e^(-t/τ))]{}
+[63.2% at t = τ]{}
+::: 
+-->
+<!-- :::: -->
 :::::
 
 

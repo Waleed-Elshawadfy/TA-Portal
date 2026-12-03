@@ -1,6 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#0c1626"/>
-<path d="M16 8V56M32 8V56M48 8V56M8 16H56M8 32H56M8 48H56" stroke="#1f3350" stroke-width="1" fill="none"/>
-<path d="M10 52 C 18 20, 30 16, 54 14" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round"/>
-<circle cx="54" cy="14" r="3.5" fill="#fbbf24"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Waleed — ECE TA Portal">
+  <title>Waleed — ECE TA Portal</title>
+
+  <!-- Graphite badge (site surface colour) -->
+  <rect width="64" height="64" rx="13" fill="#0c1626"/>
+
+  <!-- Oscilloscope graticule: the graph-paper motif from logo.svg -->
+  <g stroke="#1b3049" stroke-width="1">
+    <path d="M22 5V59M42 5V59M5 22H59M5 42H59"/>
+  </g>
+
+  <!-- W for Waleed, drawn as a signal trace: two rounded valleys, one peak -->
+  <path d="M10 20 C13 44 17 48 21 48 C25 48 29 26 32 21 C35 26 39 48 43 48 C47 48 51 44 54 20"
+        fill="none" stroke="#9ec5ff" stroke-width="7"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Source node (amber marker, as on the hero trace) -->
+  <circle cx="10" cy="20" r="5" fill="#fbbf24"/>
 </svg>
