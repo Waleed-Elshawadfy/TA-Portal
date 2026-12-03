@@ -1,0 +1,10 @@
+---
+title: "Tutorial 2: Bode Plot asymptotes"
+description: "Scketching Bode plot asymptotes from transfer function"
+date: 2026-12-10            # also sets the order in the list
+categories: [test]
+---
+
+## What is a Bode Plot asymptotes?
+
+**Bode plot asymptotes** Simple way of predicting the Bode plot of a system

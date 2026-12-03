@@ -39,54 +39,33 @@
     ]
   },
   {
-    "objectID": "2026-2027/fall/test_course/index.html",
-    "href": "2026-2027/fall/test_course/index.html",
-    "title": "Practice making courses",
+    "objectID": "2026-2027/fall/test_course/tutorials/t01-example.html",
+    "href": "2026-2027/fall/test_course/tutorials/t01-example.html",
+    "title": "Tutorial 1: What is Bode Plot",
     "section": "",
-    "text": "Level\nN/A\n\n\nSections\nN/A\n\n\nOffice hours",
+    "text": "Bode plot simply shows the relation between the transfer function of a system (gain and phase) vs frequency.",
     "crumbs": [
       "Home",
       "Academic year 2026–2027",
       "fall 2027",
-      "Practice making courses"
+      "Practice making courses",
+      "Tutorials",
+      "Tutorial 1: What is Bode Plot"
     ]
   },
   {
-    "objectID": "2026-2027/fall/test_course/index.html#tutorials",
-    "href": "2026-2027/fall/test_course/index.html#tutorials",
-    "title": "Practice making courses",
-    "section": "Tutorials",
-    "text": "Tutorials\n\n\n\n\n\nTutorial 1: What is Bode Plot\n\n\n\ntest\n\n\n\n\nUnderstanding the Bode Plot from scratch\n\n\n\n\n\n\nDec 3, 2026\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "fall 2027",
-      "Practice making courses"
-    ]
-  },
-  {
-    "objectID": "2026-2027/fall/test_course/index.html#assignments",
-    "href": "2026-2027/fall/test_course/index.html#assignments",
-    "title": "Practice making courses",
-    "section": "Assignments",
-    "text": "Assignments\n\n\n\n\n\n\nReleased\n\n\n\nAssignment\n\n\n\nDue\n\n\n\nPoints\n\n\n\n\n\n\n\n\nDec 3, 2026\n\n\nAssignment 1: Bode Plot transfer function\n\n\n \n\n\n \n\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "fall 2027",
-      "Practice making courses"
-    ]
-  },
-  {
-    "objectID": "2026-2027/fall/index.html",
-    "href": "2026-2027/fall/index.html",
-    "title": "fall 2027",
+    "objectID": "2026-2027/fall/test_course/tutorials/t01-example.html#what-is-a-bode-plot",
+    "href": "2026-2027/fall/test_course/tutorials/t01-example.html#what-is-a-bode-plot",
+    "title": "Tutorial 1: What is Bode Plot",
     "section": "",
-    "text": "Practice making courses\n\n\nN/A\n\n\n\ntest\n\nN/A\n\nFall\n\n\n\nThis is not a course to be teach, it’s just practice to make making courses fast, easy and practical\n\n\n\n\n\nNo matching items\n Back to top",
+    "text": "Bode plot simply shows the relation between the transfer function of a system (gain and phase) vs frequency.",
     "crumbs": [
       "Home",
       "Academic year 2026–2027",
-      "fall 2027"
+      "fall 2027",
+      "Practice making courses",
+      "Tutorials",
+      "Tutorial 1: What is Bode Plot"
     ]
   },
   {
@@ -120,33 +99,84 @@
     ]
   },
   {
-    "objectID": "2026-2027/fall/test_course/tutorials/t01-example.html",
-    "href": "2026-2027/fall/test_course/tutorials/t01-example.html",
-    "title": "Tutorial 1: What is Bode Plot",
+    "objectID": "2026-2027/fall/index.html",
+    "href": "2026-2027/fall/index.html",
+    "title": "fall 2027",
     "section": "",
-    "text": "Bode plot simply shows the relation between the transfer function of a system (gain and phase) vs frequency.",
+    "text": "Practice making courses\n\n\nN/A\n\n\n\ntest\n\nN/A\n\nFall\n\n\n\nThis is not a course to be teach, it’s just practice to make making courses fast, easy and practical\n\n\n\n\n\nNo matching items\n Back to top",
     "crumbs": [
       "Home",
       "Academic year 2026–2027",
-      "fall 2027",
-      "Practice making courses",
-      "Tutorials",
-      "Tutorial 1: What is Bode Plot"
+      "fall 2027"
     ]
   },
   {
-    "objectID": "2026-2027/fall/test_course/tutorials/t01-example.html#what-is-a-bode-plot",
-    "href": "2026-2027/fall/test_course/tutorials/t01-example.html#what-is-a-bode-plot",
-    "title": "Tutorial 1: What is Bode Plot",
+    "objectID": "2026-2027/fall/test_course/index.html",
+    "href": "2026-2027/fall/test_course/index.html",
+    "title": "Practice making courses",
     "section": "",
-    "text": "Bode plot simply shows the relation between the transfer function of a system (gain and phase) vs frequency.",
+    "text": "Level\nN/A\n\n\nSections\nN/A\n\n\nOffice hours",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/index.html#tutorials",
+    "href": "2026-2027/fall/test_course/index.html#tutorials",
+    "title": "Practice making courses",
+    "section": "Tutorials",
+    "text": "Tutorials\n\n\n\n\n\nTutorial 1: What is Bode Plot\n\n\n\ntest\n\n\n\n\nUnderstanding the Bode Plot from scratch\n\n\n\n\n\n\nDec 3, 2026\n\n\n\n\n\n\n\nTutorial 2: Bode Plot asymptotes\n\n\n\ntest\n\n\n\n\nScketching Bode plot asymptotes from transfer function\n\n\n\n\n\n\nDec 10, 2026\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/index.html#assignments",
+    "href": "2026-2027/fall/test_course/index.html#assignments",
+    "title": "Practice making courses",
+    "section": "Assignments",
+    "text": "Assignments\n\n\n\n\n\n\nReleased\n\n\n\nAssignment\n\n\n\nDue\n\n\n\nPoints\n\n\n\n\n\n\n\n\nDec 3, 2026\n\n\nAssignment 1: Bode Plot transfer function\n\n\n \n\n\n \n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/tutorials/t02-test.html",
+    "href": "2026-2027/fall/test_course/tutorials/t02-test.html",
+    "title": "Tutorial 2: Bode Plot asymptotes",
+    "section": "",
+    "text": "Bode plot asymptotes Simple way of predicting the Bode plot of a system",
     "crumbs": [
       "Home",
       "Academic year 2026–2027",
       "fall 2027",
       "Practice making courses",
       "Tutorials",
-      "Tutorial 1: What is Bode Plot"
+      "Tutorial 2: Bode Plot asymptotes"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/tutorials/t02-test.html#what-is-a-bode-plot-asymptotes",
+    "href": "2026-2027/fall/test_course/tutorials/t02-test.html#what-is-a-bode-plot-asymptotes",
+    "title": "Tutorial 2: Bode Plot asymptotes",
+    "section": "",
+    "text": "Bode plot asymptotes Simple way of predicting the Bode plot of a system",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses",
+      "Tutorials",
+      "Tutorial 2: Bode Plot asymptotes"
     ]
   },
   {
