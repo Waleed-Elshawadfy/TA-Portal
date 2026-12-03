@@ -1,0 +1,13 @@
+---
+title: "Animations"
+subtitle: "Course code"
+toc: false
+---
+
+Put an `.mp4` in this folder and embed it:
+
+```markdown
+{{{< video my-animation.mp4 title="Describe the video" >}}}
+```
+
+YouTube and Vimeo links work too: `{{{< video https://youtu.be/VIDEO_ID >}}}`.

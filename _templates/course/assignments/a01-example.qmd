@@ -1,0 +1,19 @@
+---
+title: "Assignment 1: Topic"
+subtitle: "Due Monday 12 October 2026, 23:59"
+description: "One-line summary."
+date: 2026-09-28            # release date
+due: "Oct 12, 2026"         # shown in the course tables
+categories: [Topic]
+---
+
+
+
+## Problem 1
+
+Statement here.
+
+::: {.callout-tip collapse="true"}
+## Check your answers
+Final numerical answers go here.
+:::

@@ -1,0 +1,52 @@
+---
+# ── COURSE LANDING PAGE ─ copy this whole folder into a semester folder ─────
+title: "Practice making courses"                       # EDIT
+subtitle: "N/A"          # EDIT: code, year, major (shown on the course card)
+description: "This is not a course to be teach, it's just practice to make making courses fast, easy and practical"   # EDIT
+image: cover.svg                           # EDIT: replace with your own image, or regenerate:
+                                           #   python _tools/make_figures.py cover "ECE 000" sine <this folder>
+categories: [test, N/A, Fall]            # EDIT
+toc: false
+listing:
+  - id: list-tutorials
+    contents: "tutorials/*.qmd"
+    type: default
+    sort: "date asc"
+    fields: [date, title, description, categories]
+    sort-ui: false
+    filter-ui: false
+  - id: list-assignments
+    contents: "assignments/*.qmd"
+    type: table
+    sort: "date asc"
+    fields: [date, title, due, points]
+    field-display-names: {date: "Released", title: "Assignment", due: "Due", points: "Points"}
+    sort-ui: false
+    filter-ui: false
+---
+
+::: {.meta-strip}
+::: {.item}
+**Level**\
+N/A
+:::
+::: {.item}
+**Sections**\
+N/A
+:::
+::: {.item}
+**Office hours**\
+{{< var office_hours >}}
+:::
+:::
+
+
+## Tutorials {#tutorials}
+
+:::{#list-tutorials}
+:::
+
+## Assignments {#assignments}
+
+:::{#list-assignments}
+:::

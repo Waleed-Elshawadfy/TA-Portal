@@ -11,7 +11,7 @@
     "href": "index.html#current",
     "title": "",
     "section": "Quick Access to current courses",
-    "text": "Quick Access to current courses\n\n\n\n\nNo matching items"
+    "text": "Quick Access to current courses\n\n\n\n\n\n\n\n\n\n\nPractice making courses\n\n\nN/A\n\n\nThis is not a course to be teach, it’s just practice to make making courses fast, easy and practical\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "index.html#about",
@@ -28,6 +28,140 @@
     "text": "Contact\n\n\n\nEmail\n\nwaleedalshawadfy@gmail.com\n\n\n\nWhatsapp\n\n01558849599\n\n\n\nOffice\n\n\n\n\n\nOffice hours\n\n\n\n\nYou’re very welcome to contact me whether you have a quick question or just want to talk through something from class, please don’t hesitate to reach out."
   },
   {
+    "objectID": "2026-2027/index.html",
+    "href": "2026-2027/index.html",
+    "title": "Academic year 2026–2027",
+    "section": "",
+    "text": "Each year has two semesters, and each semester has the courses I am teaching in it, from first-year ECE up to fourth-year electives, plus service courses for other majors. Pick a semester to see its courses.\n\n\n\nunteached, test course\n\n\nFall semester\nOpen fall page\n\n\n\n\nCurrent Semester\n\n\nSpring semester\nFebruary to June Courses\nOpen spring page\n\n\n\n\n\n\n\n\n Back to top",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/index.html",
+    "href": "2026-2027/fall/test_course/index.html",
+    "title": "Practice making courses",
+    "section": "",
+    "text": "Level\nN/A\n\n\nSections\nN/A\n\n\nOffice hours",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/index.html#tutorials",
+    "href": "2026-2027/fall/test_course/index.html#tutorials",
+    "title": "Practice making courses",
+    "section": "Tutorials",
+    "text": "Tutorials\n\n\n\n\n\nTutorial 1: What is Bode Plot\n\n\n\ntest\n\n\n\n\nUnderstanding the Bode Plot from scratch\n\n\n\n\n\n\nDec 3, 2026\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/index.html#assignments",
+    "href": "2026-2027/fall/test_course/index.html#assignments",
+    "title": "Practice making courses",
+    "section": "Assignments",
+    "text": "Assignments\n\n\n\n\n\n\nReleased\n\n\n\nAssignment\n\n\n\nDue\n\n\n\nPoints\n\n\n\n\n\n\n\n\nDec 3, 2026\n\n\nAssignment 1: Bode Plot transfer function\n\n\n \n\n\n \n\n\n\n\n\n\nNo matching items",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/index.html",
+    "href": "2026-2027/fall/index.html",
+    "title": "fall 2027",
+    "section": "",
+    "text": "Practice making courses\n\n\nN/A\n\n\n\ntest\n\nN/A\n\nFall\n\n\n\nThis is not a course to be teach, it’s just practice to make making courses fast, easy and practical\n\n\n\n\n\nNo matching items\n Back to top",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/assignments/a01-example.html",
+    "href": "2026-2027/fall/test_course/assignments/a01-example.html",
+    "title": "Assignment 1: Bode Plot transfer function",
+    "section": "",
+    "text": "Draw the Bode plot of the transfer function $ s = $.\n\n\n\n\n\n\nTipCheck your answers\n\n\n\n\n\nFinal numerical answers go here.",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses",
+      "Assignments",
+      "Assignment 1: Bode Plot transfer function"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/assignments/a01-example.html#problem-1",
+    "href": "2026-2027/fall/test_course/assignments/a01-example.html#problem-1",
+    "title": "Assignment 1: Bode Plot transfer function",
+    "section": "",
+    "text": "Draw the Bode plot of the transfer function $ s = $.\n\n\n\n\n\n\nTipCheck your answers\n\n\n\n\n\nFinal numerical answers go here.",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses",
+      "Assignments",
+      "Assignment 1: Bode Plot transfer function"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/tutorials/t01-example.html",
+    "href": "2026-2027/fall/test_course/tutorials/t01-example.html",
+    "title": "Tutorial 1: What is Bode Plot",
+    "section": "",
+    "text": "Bode plot simply shows the relation between the transfer function of a system (gain and phase) vs frequency.",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses",
+      "Tutorials",
+      "Tutorial 1: What is Bode Plot"
+    ]
+  },
+  {
+    "objectID": "2026-2027/fall/test_course/tutorials/t01-example.html#what-is-a-bode-plot",
+    "href": "2026-2027/fall/test_course/tutorials/t01-example.html#what-is-a-bode-plot",
+    "title": "Tutorial 1: What is Bode Plot",
+    "section": "",
+    "text": "Bode plot simply shows the relation between the transfer function of a system (gain and phase) vs frequency.",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "fall 2027",
+      "Practice making courses",
+      "Tutorials",
+      "Tutorial 1: What is Bode Plot"
+    ]
+  },
+  {
+    "objectID": "2026-2027/spring/index.html",
+    "href": "2026-2027/spring/index.html",
+    "title": "Spring 2027",
+    "section": "",
+    "text": "No matching items\n Back to top",
+    "crumbs": [
+      "Home",
+      "Academic year 2026–2027",
+      "Spring 2027"
+    ]
+  },
+  {
     "objectID": "archive/index.html",
     "href": "archive/index.html",
     "title": "Archive",
@@ -36,185 +170,6 @@
     "crumbs": [
       "Home",
       "Archive"
-    ]
-  },
-  {
-    "objectID": "2026-2027/index.html",
-    "href": "2026-2027/index.html",
-    "title": "Academic year 2026–2027",
-    "section": "",
-    "text": "Each year has two semesters, and each semester has the courses I am teaching in it, from first-year ECE up to fourth-year electives, plus service courses for other majors. Pick a semester to see its courses.\n\n\nFall semester\nN/A\n\n\n\nCurrent Semester\n\n\nSpring semester\nFebruary to June Courses\nOpen spring page\n\n\n\n\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/index.html",
-    "href": "2026-2027/spring/index.html",
-    "title": "Spring 2027",
-    "section": "",
-    "text": "Animations\n\n\nCourse code\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCourse name\n\n\nECE 000, 3rd-year ECE\n\n\n\nECE\n\nYear 3\n\nFall\n\n\n\nOne or two sentences about what this course covers.\n\n\n\n\n\nNo matching items\n Back to top",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/index.html",
-    "href": "2026-2027/spring/test_course/index.html",
-    "title": "Course name",
-    "section": "",
-    "text": "Level\n3rd year, ECE\n\n\nSections\nDay, time, room\n\n\nOffice hours",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/index.html#animations",
-    "href": "2026-2027/spring/test_course/index.html#animations",
-    "title": "Course name",
-    "section": "Animations",
-    "text": "Animations\nOpen the animation gallery",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/index.html#tutorials",
-    "href": "2026-2027/spring/test_course/index.html#tutorials",
-    "title": "Course name",
-    "section": "Tutorials",
-    "text": "Tutorials\n\n\n\n\n\nTutorial 1: Topic\n\n\n\nTopic\n\nPython\n\n\n\n\nOne-line summary shown in the course page list.\n\n\n\n\n\n\nSep 15, 2026\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/index.html#assignments",
-    "href": "2026-2027/spring/test_course/index.html#assignments",
-    "title": "Course name",
-    "section": "Assignments",
-    "text": "Assignments\n\n\n\n\n\n\nReleased\n\n\n\nAssignment\n\n\n\nDue\n\n\n\nPoints\n\n\n\n\n\n\n\n\nSep 28, 2026\n\n\nAssignment 1: Topic\n\n\nOct 12, 2026\n\n\n100\n\n\n\n\n\n\nNo matching items",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/assignments/a01-example.html",
-    "href": "2026-2027/spring/test_course/assignments/a01-example.html",
-    "title": "Assignment 1: Topic",
-    "section": "",
-    "text": "Released\n28 September 2026\n\n\nDue\n12 October 2026, 23:59\n\n\nPoints\n100",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name",
-      "Assignments",
-      "Assignment 1: Topic"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/assignments/a01-example.html#problem-1-50-points",
-    "href": "2026-2027/spring/test_course/assignments/a01-example.html#problem-1-50-points",
-    "title": "Assignment 1: Topic",
-    "section": "Problem 1 (50 points)",
-    "text": "Problem 1 (50 points)\nStatement here.\n\n\n\n\n\n\nTipCheck your answers\n\n\n\n\n\nFinal numerical answers go here.",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name",
-      "Assignments",
-      "Assignment 1: Topic"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/animations/index.html",
-    "href": "2026-2027/spring/test_course/animations/index.html",
-    "title": "Animations",
-    "section": "",
-    "text": "Put an .mp4 in this folder and embed it:\n{{&lt; video my-animation.mp4 title=\"Describe the video\" &gt;}}\nYouTube and Vimeo links work too: {{&lt; video https://youtu.be/VIDEO_ID &gt;}}.\n\n\n\n\n\n Back to top",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name",
-      "Animations"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/tutorials/t01-example.html",
-    "href": "2026-2027/spring/test_course/tutorials/t01-example.html",
-    "title": "Tutorial 1: Topic",
-    "section": "",
-    "text": "Inline math like V = IR, display math with a number you can cite:\n\n\\frac{V_o}{V_i}(s) = \\frac{1}{1 + sRC}\n\\tag{1}\nRefer to it as Equation 1.",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name",
-      "Tutorials",
-      "Tutorial 1: Topic"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/tutorials/t01-example.html#equations",
-    "href": "2026-2027/spring/test_course/tutorials/t01-example.html#equations",
-    "title": "Tutorial 1: Topic",
-    "section": "",
-    "text": "Inline math like V = IR, display math with a number you can cite:\n\n\\frac{V_o}{V_i}(s) = \\frac{1}{1 + sRC}\n\\tag{1}\nRefer to it as Equation 1.",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name",
-      "Tutorials",
-      "Tutorial 1: Topic"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/tutorials/t01-example.html#a-schematic",
-    "href": "2026-2027/spring/test_course/tutorials/t01-example.html#a-schematic",
-    "title": "Tutorial 1: Topic",
-    "section": "A schematic",
-    "text": "A schematic\nDraw it in _tools/make_figures.py, run the script, then include the SVG:\n![Caption.](figures/my-circuit.svg){#fig-my fig-alt=\"Describe the circuit for screen readers.\"}",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name",
-      "Tutorials",
-      "Tutorial 1: Topic"
-    ]
-  },
-  {
-    "objectID": "2026-2027/spring/test_course/tutorials/t01-example.html#runnable-code",
-    "href": "2026-2027/spring/test_course/tutorials/t01-example.html#runnable-code",
-    "title": "Tutorial 1: Topic",
-    "section": "Runnable code",
-    "text": "Runnable code\n\nimport numpy as np\nf = np.logspace(1, 5, 5)\nprint(f)\n\n[1.e+01 1.e+02 1.e+03 1.e+04 1.e+05]\n\n\n\n\n\n\n\n\nTipCallouts\n\n\n\nUse callout-note, callout-tip, callout-warning, callout-important. Add collapse=\"true\" to hide the content until clicked (good for solutions).",
-    "crumbs": [
-      "Home",
-      "Academic year 2026–2027",
-      "Spring 2027",
-      "Course name",
-      "Tutorials",
-      "Tutorial 1: Topic"
     ]
   }
 ]

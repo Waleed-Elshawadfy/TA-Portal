@@ -1,0 +1,52 @@
+---
+# ── COURSE LANDING PAGE ─ copy this whole folder into a semester folder ─────
+title: "Course name"                       # EDIT
+subtitle: "ECE 000, 3rd-year ECE"          # EDIT: code, year, major (shown on the course card)
+description: "One or two sentences about what this course covers."   # EDIT
+image: cover.svg                           # EDIT: replace with your own image, or regenerate:
+                                           #   python _tools/make_figures.py cover "ECE 000" sine <this folder>
+categories: [ECE, Year 3, Fall]            # EDIT
+toc: false
+listing:
+  - id: list-tutorials
+    contents: "tutorials/*.qmd"
+    type: default
+    sort: "date asc"
+    fields: [date, title, description, categories]
+    sort-ui: false
+    filter-ui: false
+  - id: list-assignments
+    contents: "assignments/*.qmd"
+    type: table
+    sort: "date asc"
+    fields: [date, title, due, points]
+    field-display-names: {date: "Released", title: "Assignment", due: "Due", points: "Points"}
+    sort-ui: false
+    filter-ui: false
+---
+
+::: {.meta-strip}
+::: {.item}
+**Level**\
+3rd year, ECE
+:::
+::: {.item}
+**Sections**\
+Day, time, room
+:::
+::: {.item}
+**Office hours**\
+{{< var office_hours >}}
+:::
+:::
+
+
+## Tutorials {#tutorials}
+
+:::{#list-tutorials}
+:::
+
+## Assignments {#assignments}
+
+:::{#list-assignments}
+:::

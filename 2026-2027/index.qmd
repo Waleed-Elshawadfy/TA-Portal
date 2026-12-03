@@ -13,9 +13,14 @@ for other majors. Pick a semester to see its courses.
 
 :::: {.access-card .current}
 
+::: status-label
+unteached, test course
+:::
+
 
 ### Fall semester
-N/A
+
+[Open fall page](fall/index.qmd){.btn}
 ::::
 
 :::: access-card

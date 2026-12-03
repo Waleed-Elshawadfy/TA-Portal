@@ -1,0 +1,11 @@
+---
+title: "Tutorial 1: What is Bode Plot"
+description: "Understanding the Bode Plot from scratch"
+date: 2026-12-03            # also sets the order in the list
+categories: [test]
+---
+
+## What is a Bode Plot?
+
+**Bode plot** simply shows the relation between the transfer function of a system (gain and phase) vs frequency.
+

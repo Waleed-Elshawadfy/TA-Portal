@@ -7,7 +7,7 @@ page-layout: full
 title-block-banner: false
 listing:
   id: current-courses
-  contents: "2026-2027/spring/*/index.qmd"
+  contents: "2026-2027/fall/*/index.qmd"
   type: grid
   grid-columns: 3
   image-height: 170px

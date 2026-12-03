@@ -1,0 +1,29 @@
+---
+title: "fall 2027"
+subtitle: "Academic year 2026–2027"
+toc: false
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  grid-columns: 2
+  fields: [image, title, subtitle, categories, description]
+---
+
+<!-- ::: {.callout-note}
+## Spring courses will appear here
+The semester has not started yet. When it does, copy `_templates/course/`
+into `2026-2027/spring/`, give it a name such as `ece305-signals-systems`,
+and fill in its `index.qmd`.
+
+To show the course cards on this page, add the following to the top of this
+file (between the `---` lines) and update the home page listing:
+
+```yaml
+listing:
+  contents: "*/index.qmd"
+  type: grid
+  grid-columns: 2
+  fields: [image, title, subtitle, categories, description]
+```
+::: -->
+

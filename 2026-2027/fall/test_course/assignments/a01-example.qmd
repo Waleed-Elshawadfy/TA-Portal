@@ -1,0 +1,17 @@
+---
+title: "Assignment 1: Bode Plot transfer function"
+description: "An assignment on the first tutorial"
+date: 2026-12-03            # release date
+categories: [Topic]
+---
+
+
+
+## Problem 1
+
+Draw the Bode plot of the transfer function $ s = \frac{1}{s+1} $.
+
+::: {.callout-tip collapse="true"}
+## Check your answers
+Final numerical answers go here.
+:::

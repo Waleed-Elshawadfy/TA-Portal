@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-09-28">
-<meta name="description" content="One-line summary.">
+<meta name="dcterms.date" content="2026-12-03">
+<meta name="description" content="Understanding the Bode Plot from scratch">
 
-<title>Assignment 1: Topic – TA Portal</title>
+<title>Tutorial 1: What is Bode Plot – TA Portal</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -72,8 +72,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../../../">
-<link href="../../../../2026-2027/spring/test_course/tutorials/t01-example.html" rel="next">
-<link href="../../../../2026-2027/spring/test_course/animations/index.html" rel="prev">
+<link href="../../../../2026-2027/fall/test_course/assignments/a01-example.html" rel="prev">
 <link href="../../../../assets/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../../../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -348,7 +347,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../../2026-2027/index.html">Academic year 2026–2027</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/spring/index.html">Spring 2027</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/spring/test_course/index.html">Course name</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/spring/test_course/assignments/a01-example.html">Assignments</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/spring/test_course/assignments/a01-example.html">Assignment 1: Topic</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../../2026-2027/index.html">Academic year 2026–2027</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/fall/index.html">fall 2027</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/fall/test_course/index.html">Practice making courses</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/fall/test_course/tutorials/t01-example.html">Tutorials</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/fall/test_course/tutorials/t01-example.html">Tutorial 1: What is Bode Plot</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -357,16 +356,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../../2026-2027/index.html">Academic year 2026–2027</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/spring/index.html">Spring 2027</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/spring/test_course/index.html">Course name</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/spring/test_course/assignments/a01-example.html">Assignments</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/spring/test_course/assignments/a01-example.html">Assignment 1: Topic</a></li></ol></nav>
-      <div class="quarto-title-block"><div><h1 class="title">Assignment 1: Topic</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
-            <p class="subtitle lead">Due Monday 12 October 2026, 23:59</p>
+    <div class="quarto-title column-body"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../../2026-2027/index.html">Academic year 2026–2027</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/fall/index.html">fall 2027</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/fall/test_course/index.html">Practice making courses</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/fall/test_course/tutorials/t01-example.html">Tutorials</a></li><li class="breadcrumb-item"><a href="../../../../2026-2027/fall/test_course/tutorials/t01-example.html">Tutorial 1: What is Bode Plot</a></li></ol></nav>
+      <div class="quarto-title-block"><div><h1 class="title">Tutorial 1: What is Bode Plot</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
                   <div>
         <div class="description">
-          One-line summary.
+          Understanding the Bode Plot from scratch
         </div>
       </div>
                           <div class="quarto-categories">
-                <div class="quarto-category">Topic</div>
+                <div class="quarto-category">test</div>
               </div>
                   </div>
   </div>
@@ -378,7 +376,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <div>
       <div class="quarto-title-meta-heading">Published</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">September 28, 2026</p>
+        <p class="date">December 3, 2026</p>
       </div>
     </div>
     
@@ -412,54 +410,54 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
             </button> 
       </div>
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../../2026-2027/spring/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Spring 2027</span></a>
+  </div>
+</li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="../../../../2026-2027/spring/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-2-label">Spring 2027</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: Spring 2027">
+            <a href="../../../../2026-2027/fall/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">fall 2027</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: fall 2027">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth2 show">  
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="../../../../2026-2027/spring/test_course/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-3-label">Course name</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section: Course name">
+            <a href="../../../../2026-2027/fall/test_course/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Practice making courses</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section: Practice making courses">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth3 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../../2026-2027/spring/test_course/animations/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Animations</span></a>
-  </div>
-</li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="true">
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
  <span class="menu-text" id="quarto-sidebar-section-4-label">Assignments</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth4 show">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth4 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../../2026-2027/spring/test_course/assignments/a01-example.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Assignment 1: Topic</span></a>
+  <a href="../../../../2026-2027/fall/test_course/assignments/a01-example.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Assignment 1: Bode Plot transfer function</span></a>
   </div>
 </li>
       </ul>
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="true">
  <span class="menu-text" id="quarto-sidebar-section-5-label">Tutorials</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth4 ">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth4 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../../../2026-2027/spring/test_course/tutorials/t01-example.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Tutorial 1: Topic</span></a>
+  <a href="../../../../2026-2027/fall/test_course/tutorials/t01-example.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Tutorial 1: What is Bode Plot</span></a>
   </div>
 </li>
       </ul>
@@ -480,7 +478,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#problem-1-50-points" id="toc-problem-1-50-points" class="nav-link active" data-scroll-target="#problem-1-50-points">Problem 1 (50 points)</a></li>
+  <li><a href="#what-is-a-bode-plot" id="toc-what-is-a-bode-plot" class="nav-link active" data-scroll-target="#what-is-a-bode-plot">What is a Bode Plot?</a></li>
   </ul>
 </nav>
     </div>
@@ -492,39 +490,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 
-<div class="meta-strip">
-<div class="item">
-<p><strong>Released</strong><br>
-28 September 2026</p>
-</div>
-<div class="item">
-<p><strong>Due</strong><br>
-12 October 2026, 23:59</p>
-</div>
-<div class="item">
-<p><strong>Points</strong><br>
-100</p>
-</div>
-</div>
-<section id="problem-1-50-points" class="level2">
-<h2 class="anchored" data-anchor-id="problem-1-50-points">Problem 1 (50 points)</h2>
-<p>Statement here.</p>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Check your answers
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>Final numerical answers go here.</p>
-</div>
-</div>
-</div>
+<section id="what-is-a-bode-plot" class="level2">
+<h2 class="anchored" data-anchor-id="what-is-a-bode-plot">What is a Bode Plot?</h2>
+<p><strong>Bode plot</strong> simply shows the relation between the transfer function of a system (gain and phase) vs frequency.</p>
 
 
 <!-- -->
@@ -1133,49 +1101,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../../../../2026-2027/spring/test_course/animations/index.html" class="pagination-link" aria-label="Animations">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Animations</span>
+      <a href="../../../../2026-2027/fall/test_course/assignments/a01-example.html" class="pagination-link" aria-label="Assignment 1: Bode Plot transfer function">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Assignment 1: Bode Plot transfer function</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../../../2026-2027/spring/test_course/tutorials/t01-example.html" class="pagination-link" aria-label="Tutorial 1: Topic">
-        <span class="nav-page-text">Tutorial 1: Topic</span> <i class="bi bi-arrow-right-short"></i>
-      </a>
   </div>
 </nav><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Assignment 1: Topic"</span></span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">subtitle:</span><span class="co"> "Due Monday 12 October 2026, 23:59"</span></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="an">description:</span><span class="co"> "One-line summary."</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> 2026-09-28            # release date</span></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="an">due:</span><span class="co"> "Oct 12, 2026"         # shown in the course table</span></span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="an">points:</span><span class="co"> 100</span></span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="an">categories:</span><span class="co"> [Topic]</span></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>::: {.meta-strip}</span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>::: {.item}</span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>**Released**\</span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>28 September 2026</span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>::: {.item}</span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>**Due**\</span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>12 October 2026, 23:59</span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>::: {.item}</span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>**Points**\</span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>100</span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a><span class="fu">## Problem 1 (50 points)</span></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>Statement here.</span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>::: {.callout-tip collapse="true"}</span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a><span class="fu">## Check your answers</span></span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>Final numerical answers go here.</span>
-<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Tutorial 1: What is Bode Plot"</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">description:</span><span class="co"> "Understanding the Bode Plot from scratch"</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="an">date:</span><span class="co"> 2026-12-03            # also sets the order in the list</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="an">categories:</span><span class="co"> [test]</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="fu">## What is a Bode Plot?</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>**Bode plot** simply shows the relation between the transfer function of a system (gain and phase) vs frequency.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer">
