@@ -1,6 +1,7 @@
 ---
 title: "Spring 2027"
 subtitle: "Academic year 2026–2027"
+description: "Courses and material for the spring semester."
 toc: false
 listing:
   contents: "*/index.qmd"
@@ -8,6 +9,11 @@ listing:
   grid-columns: 2
   fields: [image, title, subtitle, categories, description]
 ---
+
+<div class="empty-packet">
+<p class="status-label">Not open yet</p>
+<p>The spring packet will open before the semester starts. Course pages and their material will appear here.</p>
+</div>
 
 <!-- ::: {.callout-note}
 ## Spring courses will appear here
@@ -26,4 +32,3 @@ listing:
   fields: [image, title, subtitle, categories, description]
 ```
 ::: -->
-

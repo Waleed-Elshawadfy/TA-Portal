@@ -1,6 +1,6 @@
 ---
 pagetitle: "Waleed Elshawadfy | TA Portal"
-description: "Tutorials, assignments for my courses."
+description: "Tutorials, assignment briefs, and course notes for the courses I teach."
 toc: false
 sidebar: false
 page-layout: full
@@ -8,111 +8,114 @@ title-block-banner: false
 listing:
   id: current-courses
   contents: "2026-2027/fall/*/index.qmd"
-  type: grid
-  grid-columns: 3
-  image-height: 170px
-  max-description-length: 120
-  fields: [image, title, subtitle, description]
+  type: default
   sort: "title asc"
   sort-ui: false
   filter-ui: false
+  fields: [title, subtitle, description]
 ---
 
-::::: home
-::::: hero
-:::: hero-text
-# {{< var name >}}
+<div class="packet-home">
+<section class="packet-hero" aria-labelledby="packet-name">
+<div class="packet-cover">
+<div class="cover-imprint">
+<span>Zagazig University</span>
+<span>ECE Department</span>
+</div>
+<h1 id="packet-name">Waleed Elshawadfy</h1>
+<p class="cover-role">Teaching Assistant, ECE Department, Zagazig University</p>
+<div class="cover-rule"></div>
+<div class="cover-term">
+<p class="cover-label">Current packet</p>
+<p class="cover-year">2026–2027</p>
+<p class="cover-course">Fall 2026</p>
+</div>
+<div class="cover-actions">
+<a class="btn btn-cover" href="2026-2027/fall/index.qmd">Open fall packet <span aria-hidden="true">→</span></a>
+<a class="btn btn-cover-ghost" href="archive/index.qmd">Past packets</a>
+</div>
+<p class="cover-foot">Tutorials, assignment briefs, and course notes for the courses I teach.</p>
+</div>
 
-::: role
-{{< var role >}}, {{< var university >}}
-:::
+<div class="packet-contents">
+<nav class="packet-tabs" aria-label="Packet sections">
+<a class="packet-tab is-current" href="2026-2027/fall/index.qmd" aria-current="page">Fall 26</a>
+<a class="packet-tab" href="2026-2027/spring/index.qmd">Spring 27</a>
+<a class="packet-tab" href="archive/index.qmd">Archive</a>
+</nav>
 
-Tutorials and assignmnets for the courses I teach.
+<p class="contents-label">Contents</p>
+<ol class="packet-index">
+<li><a href="#current"><span>Current courses</span><span class="index-page">01</span></a></li>
+<li><a href="#about"><span>About</span><span class="index-page">02</span></a></li>
+<li><a href="#contact"><span>Contact</span><span class="index-page">03</span></a></li>
+<li><a href="archive/index.qmd"><span>Past packets</span><span class="index-page">04</span></a></li>
+</ol>
 
-::: hero-actions
-[Current year material](2026-2027/index.qmd){.btn .btn-hero}
-[Archive](archive/index.qmd){.btn}
-[Contact me](#contact){.btn}
-:::
-::::
+<div class="current-packet" id="current">
+<div class="current-head">
+<h2 class="contents-label">Now in session</h2>
+<p class="current-term">Fall 2026</p>
+</div>
+<div id="current-courses"></div>
+</div>
+</div>
+</section>
 
-<!-- :::: {.cut .graphite .cobalt-scope} -->
-<!-- ::: cobalt-scope-bar
-[CH1 · RC STEP RESPONSE]{.cobalt-scope-title}
-[τ = RC]{.cobalt-scope-title}
-::: 
--->
+<section class="home-section" id="about">
+<div class="about-split">
+<h2>About me</h2>
+<div>
+<div class="about-copy">
+<p>I’m Waleed Elshawadfy Abdallah, a 2025 Electronics and Communications Engineering graduate. I currently work as a Teaching Assistant at the Faculty of Engineering, Zagazig University.</p>
+</div>
+<dl class="fact-rows">
+<div class="fact-row">
+<dt>Department</dt>
+<dd>{{< var department >}}</dd>
+</div>
+<div class="fact-row">
+<dt>University</dt>
+<dd>{{< var university >}}</dd>
+</div>
+<div class="fact-row">
+<dt>Current packet</dt>
+<dd>2026–2027 · Fall 2026</dd>
+</div>
+</dl>
+</div>
+</div>
+</section>
 
-![](assets/hero-rotating.svg){fig-alt="RC step response oscilloscope trace"}
+<section class="home-section" id="contact">
+<h2>Contact</h2>
+<p class="section-note">You’re very welcome to reach out with a quick question, or to talk through something from class.</p>
+<div class="contact-grid">
+<div class="contact-item">
+<div class="label">Email</div>
+<p><a href="mailto:{{< var email >}}">{{< var email >}}</a></p>
+</div>
+<div class="contact-item">
+<div class="label">WhatsApp</div>
+<p><a href="https://wa.me/201558849599">01558849599</a></p>
+</div>
+<div class="contact-item">
+<div class="label">Office</div>
+<p>{{< var office >}}</p>
+</div>
+<div class="contact-item">
+<div class="label">Office hours</div>
+<p>{{< var office_hours >}}</p>
+</div>
+</div>
+<p class="contact-note">Please don’t hesitate to reach out — whether it is a quick question or something you want to work through properly.</p>
+</section>
 
-<!-- ::: cobalt-scope-foot
-[v(t) = V_s (1 − e^(-t/τ))]{}
-[63.2% at t = τ]{}
-::: 
--->
-<!-- :::: -->
-:::::
-
-
-
-:::: home-section
-## Quick Access to current courses {#current}
-:::{#current-courses}
-:::
-::::
-
-
-
-:::: home-section
-:::: about-lead
-## About me {#about}
-
-I'm Waleed Elshawadfy Abdallah, a 2025 Electronics and Communications Engineering graduate. I currently work as a Teaching Assistant at the Faculty of Engineering, Zagazig University.
-::::
-::::
-
-
-:::: home-section
-## Contact {#contact}
-
-::::: contact-grid
-:::: contact-item
-::: label
-Email
-:::
-
-[waleedalshawadfy@gmail.com](mailto:waleedalshawadfy@gmail.com)
-::::
-
-:::: contact-item
-::: label
-Whatsapp
-:::
-
-[01558849599](https://wa.me/201558849599)
-::::
-
-
-
-
-:::: contact-item
-::: label
-Office
-:::
-
-{{< var office >}}
-::::
-
-:::: contact-item
-::: label
-Office hours
-:::
-
-{{< var office_hours >}}
-::::
-
-:::::
-*You're very welcome* to contact me whether you have a quick question or just want to talk through something from class, please don't hesitate to reach out.  
-::::
-
-:::::
+<div class="archive-band">
+<div>
+<h2>Past packets</h2>
+<p>Previous years stay online exactly as they were taught, for revision and reference.</p>
+</div>
+<a class="btn" href="archive/index.qmd">Open archive</a>
+</div>
+</div>

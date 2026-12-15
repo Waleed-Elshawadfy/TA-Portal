@@ -1,8 +1,8 @@
 ---
 # ── COURSE LANDING PAGE ─ copy this whole folder into a semester folder ─────
 title: "Practice making courses"                       # EDIT
-subtitle: "N/A"          # EDIT: code, year, major (shown on the course card)
-description: "This is not a course to be teach, it's just practice to make making courses fast, easy and practical"   # EDIT
+subtitle: "Test course · Fall 2026"          # EDIT: code, year, major (shown on the course card)
+description: "This is not a course I teach; it is a practice course used to make building course pages fast, easy, and practical."   # EDIT
 image: cover.svg                           # EDIT: replace with your own image, or regenerate:
                                            #   python _tools/make_figures.py cover "ECE 000" sine <this folder>
 categories: [test, N/A, Fall]            # EDIT

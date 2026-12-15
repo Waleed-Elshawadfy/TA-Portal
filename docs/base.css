@@ -1,6 +1,13 @@
-/* Hallmark Floor base rules */
+/* Course Packet — global type, paper, rules, browser surfaces */
 html {
   overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 body {
@@ -9,50 +16,60 @@ body {
   color: var(--color-ink);
   font-family: var(--font-body);
   font-size: var(--text-md);
-  line-height: 1.65;
+  line-height: 1.68;
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
-h1, h2, h3, h4 {
+::selection {
+  background: var(--color-cover);
+  color: var(--color-cover-ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
-  font-weight: var(--display-weight);
+  font-weight: 650;
   letter-spacing: var(--tracking-display);
   color: var(--color-ink);
   text-wrap: balance;
   overflow-wrap: break-word;
   min-width: 0;
+  line-height: 1.02;
 }
 
 h1 {
   font-size: var(--text-display);
-  line-height: 1.02;
 }
 
 h2 {
   font-size: var(--text-section);
-  line-height: 1.08;
+  line-height: 1.04;
 }
 
 h3 {
   font-size: var(--text-title);
-  font-weight: 500;
-  line-height: 1.2;
+  line-height: 1.18;
 }
 
 p {
   text-wrap: pretty;
 }
 
-/* Center videos like figures */
-video {
-  display: block;
-  margin-inline: auto;
-  max-width: 100%;
-  height: auto;
+a {
+  color: var(--color-accent);
+  text-decoration-color: color-mix(in oklch, var(--color-accent) 55%, transparent);
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1px;
+  transition: color var(--dur-micro) var(--ease-out), text-decoration-color var(--dur-micro) var(--ease-out);
 }
 
-/* Instant, high-contrast focus ring on every interactive element */
+a:hover {
+  color: var(--color-cover);
+  text-decoration-color: var(--color-cover);
+}
+
+/* Focus ring */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
@@ -61,7 +78,7 @@ textarea:focus-visible,
 summary:focus-visible,
 [tabindex]:focus-visible {
   outline: 2px solid var(--color-focus);
-  outline-offset: 2px;
+  outline-offset: 3px;
   transition: none;
 }
 
@@ -69,6 +86,30 @@ summary:focus-visible,
 table,
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+/* Video */
+video {
+  display: block;
+  margin-inline: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Browser surfaces */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-paper-2);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-rule-2);
+  border: 3px solid var(--color-paper-2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cover);
 }
 
 @media (prefers-reduced-motion: reduce) {

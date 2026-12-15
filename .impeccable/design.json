@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T12:14:00+02:00",
+  "title": "Design System: TA Portal",
+  "extensions": {
+    "colorMeta": {
+      "cover": {
+        "role": "primary",
+        "displayName": "Brick Cover",
+        "canonical": "#c53f2a",
+        "tonalRamp": ["#2b0000", "#570000", "#830000", "#ae2814", "#d6503a", "#f97962", "#ffa58f", "#ffd3c0"]
+      },
+      "cover-ink": {
+        "role": "primary",
+        "displayName": "Cover Ink",
+        "canonical": "#fff8ec",
+        "tonalRamp": ["#0e0b06", "#29241d", "#464138", "#666056", "#888177", "#aaa49a", "#cec8bf", "#f2eee6"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Packet Paper",
+        "canonical": "#f3f0e7",
+        "tonalRamp": ["#0c0b08", "#272520", "#44423b", "#646159", "#85827a", "#a7a59d", "#cbc9c2", "#f0eee9"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Packet Ink",
+        "canonical": "#191917",
+        "tonalRamp": ["#0b0b0a", "#252523", "#424240", "#61615f", "#828280", "#a5a5a3", "#c9c9c7", "#eeeeed"]
+      },
+      "accent": {
+        "role": "secondary",
+        "displayName": "Deep Green Link",
+        "canonical": "#0e5c4a",
+        "tonalRamp": ["#001109", "#002e22", "#034e3e", "#296f5d", "#4d917d", "#75b4a0", "#a0d7c5", "#cefaeb"]
+      },
+      "ochre": {
+        "role": "tertiary",
+        "displayName": "Signal Ochre",
+        "canonical": "#e8b84a",
+        "tonalRamp": ["#1b0400", "#3d1c00", "#603900", "#845800", "#a77a00", "#c99e38", "#eac471", "#ffebaa"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "#6d675c",
+        "tonalRamp": ["#0e0b06", "#29241d", "#464138", "#666056", "#888276", "#aaa499", "#cec8be", "#f2eee6"]
+      },
+      "archive": {
+        "role": "tertiary",
+        "displayName": "Archive Stamp",
+        "canonical": "#7b7466",
+        "tonalRamp": ["#0e0b05", "#29241b", "#474135", "#676053", "#898273", "#aba496", "#cfc8bc", "#f3eee4"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Cover name only; allowed to wrap to two lines." },
+      "section": { "displayName": "Section", "purpose": "Page titles and major section headings." },
+      "title": { "displayName": "Title", "purpose": "Card and listing titles." },
+      "lead": { "displayName": "Lead", "purpose": "The one-sentence intro under a page title." },
+      "body": { "displayName": "Body", "purpose": "Running copy; keep the measure at 65-75ch." },
+      "label": { "displayName": "Label", "purpose": "Dates, page numbers, status, breadcrumbs, metadata keys." }
+    },
+    "shadows": [
+      { "name": "sheet", "value": "0 28px 70px -44px rgb(25 25 23 / 0.5)", "purpose": "The home packet sheet sitting above the paper field." },
+      { "name": "lift", "value": "0 14px 30px -24px rgb(25 25 23 / 0.6)", "purpose": "Hover lift on listing cards." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "All interface transitions; exponential ease-out." },
+      { "name": "dur-micro", "value": "120ms", "purpose": "Hover and colour changes." },
+      { "name": "dur-short", "value": "240ms", "purpose": "Small reveals." },
+      { "name": "dur-long", "value": "480ms", "purpose": "The single authored page moment." }
+    ],
+    "breakpoints": [
+      { "name": "wide", "value": "1180px" },
+      { "name": "stack", "value": "1020px" },
+      { "name": "sidebar", "value": "991.98px" },
+      { "name": "phone", "value": "720px" }
+    ],
+    "darkMode": {
+      "paper": "#171613",
+      "paper-2": "#211f1a",
+      "paper-3": "#2b2822",
+      "ink": "#f3eadb",
+      "ink-2": "#d8cfbf",
+      "muted": "#a69c8c",
+      "cover": "#e05a3f",
+      "cover-deep": "#c74830",
+      "cover-ink": "#1a1511",
+      "accent": "#8ccdb8",
+      "ochre": "#f0c565",
+      "note": "Same roles, inverted field; cover ink goes dark on the lighter brick."
+    }
+  },
+  "components": [
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button",
+      "description": "Default action on paper; hover inverts to ink.",
+      "html": "<a href=\"#\" class=\"ds-btn\">Open archive</a>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; min-height:44px; padding:.6rem 1rem; border:1px solid var(--color-ink); border-radius:2px; background:transparent; color:var(--color-ink); font-family:var(--font-display); font-weight:550; font-size:.8rem; line-height:1.1; letter-spacing:.04em; text-decoration:none; transition:background 120ms cubic-bezier(.22,1,.36,1), color 120ms cubic-bezier(.22,1,.36,1); } .ds-btn:hover { background:var(--color-ink); color:var(--color-paper); } .ds-btn:active { transform:translateY(1px); } .ds-btn:focus-visible { outline:2px solid var(--color-focus); outline-offset:2px; }"
+    },
+    {
+      "name": "Cover Button",
+      "kind": "button",
+      "refersTo": "button-cover",
+      "description": "Primary action on the brick cover; solid cover ink.",
+      "html": "<a href=\"#\" class=\"ds-btn-cover\">Open fall packet <span aria-hidden=\"true\">→</span></a>",
+      "css": ".ds-btn-cover { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; min-height:44px; padding:.6rem 1rem; border:1px solid var(--color-cover-ink); border-radius:2px; background:var(--color-cover-ink); color:var(--color-cover); font-family:var(--font-display); font-weight:550; font-size:.8rem; letter-spacing:.04em; text-decoration:none; transition:background 120ms cubic-bezier(.22,1,.36,1), color 120ms cubic-bezier(.22,1,.36,1); } .ds-btn-cover:hover { background:var(--color-ink); border-color:var(--color-ink); color:var(--color-cover-ink); } .ds-btn-cover:active { transform:translateY(1px); } .ds-btn-cover:focus-visible { outline:2px solid var(--color-cover-ink); outline-offset:2px; }"
+    },
+    {
+      "name": "Cover Ghost Button",
+      "kind": "button",
+      "refersTo": "button-cover-ghost",
+      "description": "Secondary action on the cover; 78% cover-ink border keeps 3:1.",
+      "html": "<a href=\"#\" class=\"ds-btn-ghost\">Past packets</a>",
+      "css": ".ds-btn-ghost { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; min-height:44px; padding:.6rem 1rem; border:1px solid color-mix(in oklch, var(--color-cover-ink) 78%, transparent); border-radius:2px; background:transparent; color:var(--color-cover-ink); font-family:var(--font-display); font-weight:550; font-size:.8rem; letter-spacing:.04em; text-decoration:none; transition:background 120ms cubic-bezier(.22,1,.36,1), color 120ms cubic-bezier(.22,1,.36,1); } .ds-btn-ghost:hover { background:var(--color-cover-ink); border-color:var(--color-cover-ink); color:var(--color-cover); } .ds-btn-ghost:focus-visible { outline:2px solid var(--color-cover-ink); outline-offset:2px; }"
+    },
+    {
+      "name": "Packet Tab",
+      "kind": "nav",
+      "refersTo": "packet-tab",
+      "description": "Thumb tab on the packet edge; current tab decoded in brick.",
+      "html": "<nav class=\"ds-tabs\" aria-label=\"Packet sections\"><a href=\"#\" class=\"ds-tab is-current\" aria-current=\"page\">Fall 26</a><a href=\"#\" class=\"ds-tab\">Spring 27</a><a href=\"#\" class=\"ds-tab\">Archive</a></nav>",
+      "css": ".ds-tabs { display:flex; flex-direction:column; gap:4px; } .ds-tab { display:flex; align-items:center; justify-content:center; width:34px; min-height:88px; background:var(--color-paper-2); border:1px solid var(--color-rule); color:var(--color-ink-2); font-family:var(--font-mono); font-size:.66rem; letter-spacing:.06em; text-transform:uppercase; text-decoration:none; writing-mode:vertical-rl; transform:rotate(180deg); } .ds-tab:hover { background:var(--color-paper-3); color:var(--color-ink); } .ds-tab.is-current { background:var(--color-cover); border-color:var(--color-cover); color:var(--color-cover-ink); } .ds-tab:focus-visible { outline:2px solid var(--color-focus); outline-offset:2px; }"
+    },
+    {
+      "name": "Access Card",
+      "kind": "card",
+      "refersTo": "access-card",
+      "description": "Semester card; the current one inverts to brick, upcoming stays paper.",
+      "html": "<a href=\"#\" class=\"ds-access-card is-current\"><span class=\"ds-status\">Now in session</span><span class=\"ds-card-title\">Fall 2026</span><p>Current semester material.</p></a>",
+      "css": ".ds-access-card { display:flex; flex-direction:column; justify-content:space-between; gap:1rem; min-height:290px; padding:2.25rem; border:1px solid var(--color-rule); border-radius:2px; background:var(--color-paper); color:var(--color-ink); text-decoration:none; } .ds-access-card .ds-status { display:flex; align-items:center; gap:.45rem; font-family:var(--font-mono); font-size:.66rem; letter-spacing:.08em; text-transform:uppercase; color:var(--color-cover-text); } .ds-access-card .ds-status::before { content:\"\"; width:7px; height:7px; background:currentColor; } .ds-access-card .ds-card-title { font-family:var(--font-display); font-weight:650; font-size:2.8rem; line-height:.98; letter-spacing:-.035em; } .ds-access-card p { margin:0; max-width:42ch; color:var(--color-muted); font-family:var(--font-body); } .ds-access-card.is-current { background:var(--color-cover); border-color:var(--color-cover); color:var(--color-cover-ink); } .ds-access-card.is-current .ds-status, .ds-access-card.is-current p { color:var(--color-cover-ink); } .ds-access-card.is-current .ds-status::before { background:var(--color-ochre); } .ds-access-card:focus-visible { outline:2px solid var(--color-focus); outline-offset:2px; }"
+    },
+    {
+      "name": "Category Chip",
+      "kind": "chip",
+      "description": "Outlined mono chip for listing categories; no fills.",
+      "html": "<span class=\"ds-chip\">test</span>",
+      "css": ".ds-chip { display:inline-block; padding:.2rem .45rem; border:1px solid var(--color-rule-2); border-radius:2px; color:var(--color-muted); font-family:var(--font-mono); font-size:.72rem; letter-spacing:.04em; text-transform:uppercase; }"
+    },
+    {
+      "name": "Status Label",
+      "kind": "custom",
+      "description": "Mono caps with a small signal square; the packet's state marker.",
+      "html": "<p class=\"ds-status-label\">Now in session</p>",
+      "css": ".ds-status-label { display:flex; align-items:center; gap:.45rem; margin:0; font-family:var(--font-mono); font-size:.66rem; letter-spacing:.08em; text-transform:uppercase; color:var(--color-cover-text); } .ds-status-label::before { content:\"\"; width:7px; height:7px; background:currentColor; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Course Packet",
+    "overview": "The portal is a printed, tabbed teaching handout, not a dashboard. The home page is the packet cover: an institutional imprint, the teacher's name at poster scale, the current packet label, and one action to open the term. The right-hand page continues as a contents sheet with page-numbered rows and the live course entry, so the first screen answers \"what is current, and where do I click\".\n\nEvery other surface is a sheet inside the same packet. Year pages are divider sheets with two semester cards, semester pages are section openers, course pages are the ruled handouts that carry tutorials and assignments, and the archive keeps old packets in place under a cancelled stamp instead of deleting them. The world refuses the generic portal: no hero metrics, no uniform icon-card grid, no gradients, no rounded product cards.",
+    "keyCharacteristics": [
+      "Warm paper field, near-black ink, one brick-red cover, deep-green links, ochre signal marks.",
+      "Hairline rules do the structural work; corners stay at 2px.",
+      "Alexandria display, Literata reading, Azeret Mono for labels, dates, and page numbers.",
+      "Packet-edge tabs: one tab decoded in cover colour, the rest quiet paper.",
+      "Page numbers and index rows that read like a printed contents page."
+    ],
+    "rules": [
+      { "name": "The Solid Cover Ink Rule", "body": "Text on brick is solid cover-ink; a translucent white tint loses AA and is a defect, even when it looks softer.", "section": "colors" },
+      { "name": "The One Decoded Tab Rule", "body": "Exactly one packet tab carries cover colour. If two tabs shout, the student has no current term.", "section": "colors" },
+      { "name": "The Mono-Is-Measurement Rule", "body": "Monospace marks data and wayfinding (dates, page numbers, status, metadata), never ordinary prose. Using it as a \"technical\" costume breaks the packet's voice.", "section": "typography" }
+    ],
+    "dos": [
+      "Do keep text on brick at solid cover-ink; the measured pass is 4.8:1.",
+      "Do use one decoded packet tab and let the others recede.",
+      "Do set labels, dates, and page numbers in Azeret Mono at 0.72rem or larger.",
+      "Do use full hairline borders and 2px corners for every sheet, card, and chip.",
+      "Do keep the institutional imprint and the current-packet label; they are the letterhead.",
+      "Do honour prefers-reduced-motion and keep focus rings visible in both themes."
+    ],
+    "donts": [
+      "Don't tint cover text with translucent white or grey; it fails AA.",
+      "Don't ship Bootstrap's #6c757d chrome on paper; use muted or ink-2.",
+      "Don't add a coloured stripe to one side of a rounded card.",
+      "Don't build a uniform icon + heading + text card grid as page structure.",
+      "Don't use gradients, glow, glass, or faked paper texture.",
+      "Don't invent courses, dates, or enrolment numbers to fill a layout."
+    ]
+  }
+}

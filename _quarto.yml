@@ -6,6 +6,8 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "**/*.qmd"
   # Non-page files that must be copied to the website (videos, handouts, ...).
   resources:
     - "assets/**"
@@ -77,7 +79,7 @@ format:
     highlight-style: github
     code-copy: true
     code-overflow: wrap
-    code-tools: true
+    code-tools: false
     code-line-numbers: false
     fig-format: svg                        # crisp Matplotlib plots
     fig-align: center

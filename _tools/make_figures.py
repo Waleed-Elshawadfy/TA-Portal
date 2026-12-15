@@ -200,31 +200,36 @@ def resistor_network():
 # ======================================================================
 def cover(folder, code, kind):
     W, H = 640, 360
-    grid = "".join(f'<path d="M{x} 0V{H}" />' for x in range(0, W + 1, 40)) + \
-           "".join(f'<path d="M0 {y}H{W}" />' for y in range(0, H + 1, 40))
-    xs = range(40, 601, 4)
+    grid = "".join(f'<path d="M{x} 0V{H}" />' for x in range(236, W + 1, 40)) + \
+           "".join(f'<path d="M196 {y}H{W}" />' for y in range(40, H + 1, 40))
+    xs = range(236, 593, 4)
     if kind == "rc":
-        pts = [(x, 250 - 150 * (1 - math.exp(-(x - 40) / 120))) for x in xs]
-        extra = '<path d="M40 100H600" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="6 6" opacity=".8"/>'
+        pts = [(x, 252 - 126 * (1 - math.exp(-(x - 236) / 110))) for x in xs]
+        extra = '<path d="M236 104H592" stroke="#191917" stroke-width="1" stroke-dasharray="7 7" opacity=".55"/>'
     elif kind == "sine":
-        pts = [(x, 150 - 70 * math.sin((x - 40) / 560 * 4 * math.pi)) for x in xs]
-        extra = ('<path d="M40 150H600" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="6 6" opacity=".6"/>')
-    else:  # square wave with softened edges
+        pts = [(x, 186 - 64 * math.sin((x - 236) / 356 * 4 * math.pi)) for x in xs]
+        extra = '<path d="M236 104H592" stroke="#191917" stroke-width="1" stroke-dasharray="7 7" opacity=".55"/>'
+    else:
         pts = []
         for x in xs:
-            ph = ((x - 40) / 70) % 2
-            pts.append((x, 110 if ph < 1 else 200))
+            ph = ((x - 236) / 56) % 2
+            pts.append((x, 160 if ph < 1 else 214))
         extra = ""
     d = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{code} course cover">
-<rect width="{W}" height="{H}" fill="#0c1626"/>
-<g stroke="#1f3350" stroke-width="1" fill="none">{grid}</g>
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{code} course packet cover">
+<rect width="{W}" height="{H}" fill="#F3F0E7"/>
+<g stroke="#D5CEC0" stroke-width="1" fill="none">{grid}</g>
+<rect width="196" height="{H}" fill="#C53F2A"/>
+<rect x="12" y="12" width="172" height="336" fill="none" stroke="#FFF8EC" stroke-opacity=".38"/>
+<text x="98" y="206" fill="#FFF8EC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="2" text-anchor="middle" transform="rotate(-90 98 206)">COURSE PACKET</text>
 {extra}
-<path d="{d}" fill="none" stroke="#5eead4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="40" y="320" fill="#eaf1fb" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="40" font-weight="700">{code}</text>
+<path d="{d}" fill="none" stroke="#0E5C4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236 78H592" stroke="#191917" stroke-width="1"/>
+<text x="236" y="62" fill="#191917" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">{code}</text>
+<text x="236" y="298" fill="#6D675C" font-family="monospace" font-size="11" letter-spacing="1">TUTORIALS · ASSIGNMENTS · COURSE NOTES</text>
+<rect x="560" y="304" width="32" height="32" fill="#E8B84A"/>
 </svg>'''
     (folder / "cover.svg").write_text(svg, encoding="utf-8")
-
 
 # ======================================================================
 # Brand assets
@@ -273,14 +278,11 @@ def brand():
 </svg>'''
     (a / "banner.svg").write_text(banner, encoding="utf-8")
 
-    # --- logo / favicon: a graticule tile with a step-response curve
-    pts = [(10 + i * 3, 46 - 30 * (1 - math.exp(-i / 9))) for i in range(0, 15)]
-    d = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
-    logo = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" rx="14" fill="#0c1626"/>
-<path d="M16 8V56M32 8V56M48 8V56M8 16H56M8 32H56M8 48H56" stroke="#1f3350" stroke-width="1" fill="none"/>
-<path d="M10 52 C 18 20, 30 16, 54 14" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round"/>
-<circle cx="54" cy="14" r="3.5" fill="#fbbf24"/>
+    # --- logo / favicon: a packet cover with a signal monogram
+    logo = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<rect width="64" height="64" fill="#C53F2A"/>
+<path d="M15 19 L23 47 L32 29 L41 47 L49 19" fill="none" stroke="#FFF8EC" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="50" y="9" width="5" height="13" fill="#E8B84A"/>
 </svg>'''
     (a / "logo.svg").write_text(logo, encoding="utf-8")
     (a / "favicon.svg").write_text(logo, encoding="utf-8")

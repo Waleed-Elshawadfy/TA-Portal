@@ -25,7 +25,7 @@ unteached, test course
 
 :::: access-card
 ::: status-label
-Current Semester
+Current Semester 
 :::
 
 ### Spring semester

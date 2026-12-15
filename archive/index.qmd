@@ -1,27 +1,32 @@
 ---
 title: "Archive"
-subtitle: "Previous academic years"
-description: "Material from past years, kept for revision."
+subtitle: "Previous packets"
+description: "Past material, kept for revision."
 toc: false
 ---
 
-Past editions of my courses. The material is exactly as it was taught that
-year, so dates and grading details may differ from the current year.
+Past editions of my courses. The material is exactly as it was taught that year, so dates and grading details may differ from the current year.
 
+<div class="empty-packet">
+<p class="status-label">No archived years online yet</p>
+<p>When a year is archived, it will stay here exactly as it was taught.</p>
+</div>
+
+<!-- 
 ::::: access-grid
-:::: access-card
+:::: {.access-card .is-archived}
 ::: status-label
 Archived
 :::
-N/A
-<!-- 
+
 ### 2025–2026
 
 Fall and spring semesters.
 
-[Open 2025–2026](2025-2026/index.qmd){.btn} -->
+[Open 2025–2026](2025-2026/index.qmd){.btn}
 ::::
 :::::
+-->
 
 <!-- :::{.callout-tip collapse="true" appearance="minimal"}
 ## Archiving a year at the end of the year

@@ -2,8 +2,10 @@
 title: "Page not found"
 toc: false
 sidebar: false
+page-layout: full
 ---
 
 That page does not exist (or has moved to the archive).
 Go back to the [home page](index.qmd), the [current year](2026-2027/index.qmd)
 or the [archive](archive/index.qmd).
+

@@ -1,13 +1,17 @@
 ---
-title: "fall 2027"
+title: "Fall 2026"
 subtitle: "Academic year 2026–2027"
+description: "Courses and material for the fall semester."
 toc: false
 listing:
   contents: "*/index.qmd"
-  type: grid
-  grid-columns: 2
+  type: default
   fields: [image, title, subtitle, categories, description]
 ---
+
+The fall packet is open. Each course page carries its tutorial sheets, assignment briefs, and figures for the semester.
+
+## Courses
 
 <!-- ::: {.callout-note}
 ## Spring courses will appear here
@@ -26,4 +30,3 @@ listing:
   fields: [image, title, subtitle, categories, description]
 ```
 ::: -->
-
