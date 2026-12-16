@@ -1305,12 +1305,39 @@ table tbody tr:hover {
   }
   .quarto-page-breadcrumbs {
     flex: 1;
+    min-width: 0;
     padding-top: 0;
     font-size: 0.72rem;
     line-height: 1.35;
   }
   .quarto-secondary-nav .flex-grow-1 {
     display: none;
+  }
+  /* On phones the whole header scrolls away with the page. */
+  #quarto-header.fixed-top {
+    position: static !important;
+    will-change: auto !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  body.nav-fixed {
+    padding-top: 0 !important;
+  }
+  .quarto-page-breadcrumbs .breadcrumb {
+    flex-wrap: nowrap;
+    overflow: hidden;
+  }
+  .quarto-page-breadcrumbs .breadcrumb-item:not(:last-child) {
+    display: none;
+  }
+  .quarto-page-breadcrumbs .breadcrumb-item:last-child {
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .quarto-page-breadcrumbs .breadcrumb-item:last-child::before {
+    content: none;
   }
 }
 @media (max-width: 1020px) {

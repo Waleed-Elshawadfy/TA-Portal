@@ -173,7 +173,7 @@ A pale blue paper field with navy ink carries almost everything; light sky blue 
 
 The site is a sheet centred in a paper field. The home sheet is capped at `--container` (1280px) with a fluid gutter; its hero is a 7:5 split of cover and contents, and the cover keeps a 610px minimum height on desktop. Inner pages use Quarto's page columns: 270px docked sidebar, 860px body, 250px margin.
 
-- **Navigation:** 64px paper navbar with a hairline rule under it; a 56px secondary bar on mobile carries breadcrumbs and the sidebar toggle.
+- **Navigation:** 64px paper navbar with a hairline rule under it; on mobile the header scrolls away with the page and the breadcrumb bar shows only the current page.
 - **Breakpoints:** 1180px quiets the packet tabs; 1020px stacks the hero and turns tabs into a horizontal row; 991.98px collapses the sidebar; 720px tightens gutters and cover padding.
 - **Spacing rhythm:** label to value is tight (`xs`), blocks separate at `md`–`lg`, page sections at 4–9rem, and headings always carry more space above than below.
 - **Page order:** navbar → title banner (blue top rule, hairline bottom) → page columns → previous/next packet navigation → footer.
