@@ -31,11 +31,11 @@ Quarto static site, Bootstrap shell, no accounts or backend, no invented courses
 
 **THESIS:** The portal is a course packet, not a dashboard: a printed, tabbed teaching handout whose first page is the current term and whose course pages read like the sheets inside. It refuses the generic card grid and hero-metric portal.
 
-**OWN-WORLD:** Paper `#F3F0E7`, ink `#191917`, brick-red cover `#C53F2A`, deep green `#0E5C4A`, ochre `#E8B84A`. Alexandria for display and interface, Literata for reading, Azeret Mono for labels and figures. Physical details: page numbers, hairline rules, cover tabs, an imprint block, and a cancelled stamp for archived packets. The semester tab is the signature move: a strip of coloured tabs on the packet edge, current tab decoded, archive tab stamped.
+**OWN-WORLD:** Pale blue paper `#EAF1F7`, navy ink `#101D2A`, light-blue cover `#9EC9E4`, deep petrol blue `#17556E`, signal blue `#1D5578`. Alexandria for display and interface, Literata for reading, Azeret Mono for labels and figures. Physical details: page numbers, hairline rules, cover tabs, an imprint block, and a cancelled stamp for archived packets. The semester tab is the signature move: a strip of coloured tabs on the packet edge, current tab decoded, archive tab stamped.
 
 **STORY:** A student sees the current term and opens the current course in one action. They can step to the other semester, the archive, or contact without learning a new model. A returning student sees the year as a sequence, not a feed.
 
-**FIRST VIEWPORT:** At 1440 × 900: 64px paper nav; below it a two-column sheet. Left 7/12 is a brick-red cover with the name at display scale, role, current packet label, and the primary action. Right 5/12 is the contents page: page-numbered index and the live current-course entry. A vertical thumb-tab strip sits on the right edge; Fall is current, Spring and Archive are quieter. On mobile the cover stacks above the contents and the tabs become a horizontal row.
+**FIRST VIEWPORT:** At 1440 × 900: 64px paper nav; below it a two-column sheet. Left 7/12 is a light-blue cover with the name at display scale, role, current packet label, and the primary action. Right 5/12 is the contents page: page-numbered index and the live current-course entry. A vertical thumb-tab strip sits on the right edge; Fall is current, Spring and Archive are quieter. On mobile the cover stacks above the contents and the tabs become a horizontal row.
 
 **FORM:** Candidate 5 of 7 grounded directions. `seed: 02fff03acceac222`.
 

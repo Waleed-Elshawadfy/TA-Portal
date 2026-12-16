@@ -2,21 +2,20 @@
 name: TA Portal
 description: A course packet for Zagazig University ECE students — the current term first, past years kept exactly as taught.
 colors:
-  paper: "#f3f0e7"
-  paper-2: "#eae4d7"
-  paper-3: "#e0d7c6"
-  ink: "#191917"
-  ink-2: "#403c35"
-  muted: "#6d675c"
-  rule: "#d5cec0"
-  rule-2: "#b8ae9d"
-  cover: "#c53f2a"
-  cover-deep: "#a93322"
-  cover-ink: "#fff8ec"
-  accent: "#0e5c4a"
-  accent-2: "#2e8b72"
-  ochre: "#e8b84a"
-  archive: "#7b7466"
+  paper: "#eaf1f7"
+  paper-2: "#dfe9f2"
+  paper-3: "#d2dfea"
+  ink: "#101d2a"
+  ink-2: "#2b3d4d"
+  muted: "#566b7c"
+  rule: "#c5d4e1"
+  rule-2: "#a5b9cb"
+  cover: "#9ec9e4"
+  cover-deep: "#2b6f8e"
+  cover-ink: "#0e1e2b"
+  accent: "#17556e"
+  signal: "#1d5578"
+  archive: "#546575"
 typography:
   display:
     fontFamily: "Alexandria, Helvetica Neue, Arial, sans-serif"
@@ -118,7 +117,7 @@ The portal is a printed, tabbed teaching handout, not a dashboard. The home page
 Every other surface is a sheet inside the same packet. Year pages are divider sheets with two semester cards, semester pages are section openers, course pages are the ruled handouts that carry tutorials and assignments, and the archive keeps old packets in place under a cancelled stamp instead of deleting them. The world refuses the generic portal: no hero metrics, no uniform icon-card grid, no gradients, no rounded product cards.
 
 Key Characteristics:
-- Warm paper field, near-black ink, one brick-red cover, deep-green links, ochre signal marks.
+- Pale blue paper field, navy ink, one light-blue cover, deep petrol-blue links, blue signal marks.
 - Hairline rules do the structural work; corners stay at 2px.
 - Alexandria display, Literata reading, Azeret Mono for labels, dates, and page numbers.
 - Packet-edge tabs: one tab decoded in cover colour, the rest quiet paper.
@@ -128,29 +127,29 @@ Key Characteristics:
 
 ## Colors
 
-A warm paper field with black ink carries almost everything; brick red is reserved for the cover and the current state, deep green for links, ochre for small signals.
+A pale blue paper field with navy ink carries almost everything; light sky blue is reserved for the cover and the current state, deep petrol blue for links, signal blue for small marks.
 
 ### Primary
-- **Brick Cover** (`cover`): the packet cover, the current semester card, the current tab, and the title-banner rule. It is the only large saturated field on a page.
-- **Cover Ink** (`cover-ink`): all text and rules on brick. Solid, never a translucent tint.
-- **Cover Deep** (`cover-deep`): hover and pressed states on brick.
+- **Sky Cover** (`cover`): the packet cover, the current semester card, the current tab, and the title-banner rule. It is the only large blue field on a page.
+- **Cover Ink** (`cover-ink`): all text and rules on the cover. Solid navy, never a translucent tint.
+- **Cover Deep** (`cover-deep`): the darker blue for link hover on paper and scrollbar hover; light blue in dark mode.
 
 ### Secondary
-- **Deep Green** (`accent`, `accent-2`): links, focus rings, and the tip callout rule. It reads as ink with a colour, not as a second brand.
+- **Deep Petrol Blue** (`accent`): links, focus rings, and the tip callout rule. It reads as ink with a colour, not as a second brand.
 
 ### Neutral
-- **Paper** (`paper`, `paper-2`, `paper-3`): the page, inset blocks, and the quiet tab field.
+- **Paper** (`paper`, `paper-2`, `paper-3`): the pale blue page, inset blocks, and the quiet tab field.
 - **Ink** (`ink`, `ink-2`): headings and body text; `ink-2` carries secondary running text and metadata.
 - **Muted** (`muted`): labels, breadcrumb current page, and footer text that must still pass AA on paper.
 - **Rules** (`rule`, `rule-2`): hairlines and table rules; `rule-2` also outlines quiet chips.
 
 ### Signal
-- **Ochre** (`ochre`): the square beside "Now in session" and warning callout rules. Small marks only.
-- **Archive Grey** (`archive`): the cancelled-stamp ink for retired packets.
+- **Signal Blue** (`signal`): the square beside "Now in session" and warning callout rules. Small marks only.
+- **Archive Slate** (`archive`): the cancelled-stamp ink for retired packets.
 
 ### Named Rules
 
-**The Solid Cover Ink Rule.** Text on brick is solid `cover-ink`; a translucent white tint loses AA and is a defect, even when it looks softer.
+**The Solid Cover Ink Rule.** Text on the cover is solid `cover-ink`; a translucent tint loses AA and is a defect, even when it looks softer.
 
 **The One Decoded Tab Rule.** Exactly one packet tab carries cover colour. If two tabs shout, the student has no current term.
 
@@ -174,10 +173,10 @@ A warm paper field with black ink carries almost everything; brick red is reserv
 
 The site is a sheet centred in a paper field. The home sheet is capped at `--container` (1280px) with a fluid gutter; its hero is a 7:5 split of cover and contents, and the cover keeps a 610px minimum height on desktop. Inner pages use Quarto's page columns: 270px docked sidebar, 860px body, 250px margin.
 
-- **Navigation:** 64px paper navbar with a brick top rule under it; a 56px secondary bar on mobile carries breadcrumbs and the sidebar toggle.
+- **Navigation:** 64px paper navbar with a hairline rule under it; a 56px secondary bar on mobile carries breadcrumbs and the sidebar toggle.
 - **Breakpoints:** 1180px quiets the packet tabs; 1020px stacks the hero and turns tabs into a horizontal row; 991.98px collapses the sidebar; 720px tightens gutters and cover padding.
 - **Spacing rhythm:** label to value is tight (`xs`), blocks separate at `md`–`lg`, page sections at 4–9rem, and headings always carry more space above than below.
-- **Page order:** navbar → title banner (brick top rule, hairline bottom) → page columns → previous/next packet navigation → footer.
+- **Page order:** navbar → title banner (blue top rule, hairline bottom) → page columns → previous/next packet navigation → footer.
 
 ## Elevation & Depth
 
@@ -195,15 +194,15 @@ Corners are 2px or square; nothing is pill-shaped. Separation comes from 1px rul
 
 ## Components
 
-**Buttons.** Quiet by default: transparent, ink border, 44px tall, display face at 0.8rem. Hover inverts to ink on paper. On the cover, the primary action is solid cover-ink on brick and the secondary is a ghost with a 78% cover-ink border; both hold AA text contrast.
+**Buttons.** Quiet by default: transparent, ink border, 44px tall, display face at 0.8rem. Hover inverts to ink on paper. On the cover, the primary action is solid cover-ink on light blue and the secondary is a ghost with a 78% cover-ink border; both hold AA text contrast.
 
-**Packet tabs.** A vertical strip on the sheet edge, 34px wide and 88px tall, mono caps. Quiet tabs sit on paper-2 with ink-2 text; the current tab is solid brick with cover ink. Below 1020px they become a horizontal row under the content; the current tab stays decoded.
+**Packet tabs.** A vertical strip on the sheet edge, 34px wide and 88px tall, mono caps. Quiet tabs sit on paper-2 with ink-2 text; the current tab is solid light blue with cover ink. Below 1020px they become a horizontal row under the content; the current tab stays decoded.
 
 **Cover.** Imprint line, display name, role, a ruled current-packet block, actions, and a closing line. The imprint is a masthead (university and department), not a decorative eyebrow, and stays above the name.
 
 **Contents index.** Numbered rows (01–04) with hairline separators on the right page, each row a link; the current course sits below a ruled "Now in session" label with term on the right.
 
-**Access cards.** Two-up semester cards at 290px minimum height, paper with a full hairline border. The current card inverts to brick with cover ink and an ochre square status mark; the upcoming card stays paper with a brick status label.
+**Access cards.** Two-up semester cards at 290px minimum height, paper with a full hairline border. The current card inverts to light blue with cover ink and a signal-blue square status mark; the upcoming card stays paper with a blue status label.
 
 **Listings.** Course and tutorial entries are ruled rows, not floating cards: display title, mono subtitle, Literata description, and an outlined category chip. Dates and points sit in mono.
 
@@ -216,15 +215,16 @@ Corners are 2px or square; nothing is pill-shaped. Separation comes from 1px rul
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep text on brick at solid `cover-ink`; the measured pass is 4.8:1.
+- **Do** keep text on the cover at solid `cover-ink`; the measured pass is 9.6:1.
 - **Do** use one decoded packet tab and let the others recede.
 - **Do** set labels, dates, and page numbers in Azeret Mono at 0.72rem or larger.
 - **Do** use full hairline borders and 2px corners for every sheet, card, and chip.
 - **Do** keep the institutional imprint and the current-packet label; they are the letterhead.
 - **Do** honour `prefers-reduced-motion` and keep focus rings visible in both themes.
+- **Do** keep the site light blue in dark mode too: navy field, light-blue cover, dark ink on the cover.
 
 ### Don't:
-- **Don't** tint cover text with translucent white or grey; it fails AA.
+- **Don't** tint cover text with translucent ink or white; it fails AA.
 - **Don't** ship Bootstrap's `#6c757d` chrome on paper; use muted or ink-2.
 - **Don't** add a coloured stripe to one side of a rounded card.
 - **Don't** build a uniform icon + heading + text card grid as page structure.

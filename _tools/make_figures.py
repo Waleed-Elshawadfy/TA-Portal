@@ -205,10 +205,10 @@ def cover(folder, code, kind):
     xs = range(236, 593, 4)
     if kind == "rc":
         pts = [(x, 252 - 126 * (1 - math.exp(-(x - 236) / 110))) for x in xs]
-        extra = '<path d="M236 104H592" stroke="#191917" stroke-width="1" stroke-dasharray="7 7" opacity=".55"/>'
+        extra = '<path d="M236 104H592" stroke="#101D2A" stroke-width="1" stroke-dasharray="7 7" opacity=".55"/>'
     elif kind == "sine":
         pts = [(x, 186 - 64 * math.sin((x - 236) / 356 * 4 * math.pi)) for x in xs]
-        extra = '<path d="M236 104H592" stroke="#191917" stroke-width="1" stroke-dasharray="7 7" opacity=".55"/>'
+        extra = '<path d="M236 104H592" stroke="#101D2A" stroke-width="1" stroke-dasharray="7 7" opacity=".55"/>'
     else:
         pts = []
         for x in xs:
@@ -217,17 +217,17 @@ def cover(folder, code, kind):
         extra = ""
     d = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{code} course packet cover">
-<rect width="{W}" height="{H}" fill="#F3F0E7"/>
-<g stroke="#D5CEC0" stroke-width="1" fill="none">{grid}</g>
-<rect width="196" height="{H}" fill="#C53F2A"/>
-<rect x="12" y="12" width="172" height="336" fill="none" stroke="#FFF8EC" stroke-opacity=".38"/>
-<text x="98" y="206" fill="#FFF8EC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="2" text-anchor="middle" transform="rotate(-90 98 206)">COURSE PACKET</text>
+<rect width="{W}" height="{H}" fill="#EAF1F7"/>
+<g stroke="#C5D4E1" stroke-width="1" fill="none">{grid}</g>
+<rect width="196" height="{H}" fill="#9EC9E4"/>
+<rect x="12" y="12" width="172" height="336" fill="none" stroke="#0E1E2B" stroke-opacity=".38"/>
+<text x="98" y="206" fill="#0E1E2B" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="2" text-anchor="middle" transform="rotate(-90 98 206)">COURSE PACKET</text>
 {extra}
-<path d="{d}" fill="none" stroke="#0E5C4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M236 78H592" stroke="#191917" stroke-width="1"/>
-<text x="236" y="62" fill="#191917" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">{code}</text>
-<text x="236" y="298" fill="#6D675C" font-family="monospace" font-size="11" letter-spacing="1">TUTORIALS · ASSIGNMENTS · COURSE NOTES</text>
-<rect x="560" y="304" width="32" height="32" fill="#E8B84A"/>
+<path d="{d}" fill="none" stroke="#17556E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M236 78H592" stroke="#101D2A" stroke-width="1"/>
+<text x="236" y="62" fill="#101D2A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">{code}</text>
+<text x="236" y="298" fill="#566B7C" font-family="monospace" font-size="11" letter-spacing="1">TUTORIALS · ASSIGNMENTS · COURSE NOTES</text>
+<rect x="560" y="304" width="32" height="32" fill="#1D5578"/>
 </svg>'''
     (folder / "cover.svg").write_text(svg, encoding="utf-8")
 
@@ -280,9 +280,9 @@ def brand():
 
     # --- logo / favicon: a packet cover with a signal monogram
     logo = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-<rect width="64" height="64" fill="#C53F2A"/>
-<path d="M15 19 L23 47 L32 29 L41 47 L49 19" fill="none" stroke="#FFF8EC" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
-<rect x="50" y="9" width="5" height="13" fill="#E8B84A"/>
+<rect width="64" height="64" fill="#9EC9E4"/>
+<path d="M15 19 L23 47 L32 29 L41 47 L49 19" fill="none" stroke="#0E1E2B" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="50" y="9" width="5" height="13" fill="#1D5578"/>
 </svg>'''
     (a / "logo.svg").write_text(logo, encoding="utf-8")
     (a / "favicon.svg").write_text(logo, encoding="utf-8")

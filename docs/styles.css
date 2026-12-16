@@ -1,5 +1,5 @@
 /* Course Packet · TA Portal
-   Paper, ink, brick-red cover. One continuous printed handout. */
+   Blue paper, navy ink, light-blue cover. One continuous printed handout. */
 
 /* ── Navigation ─────────────────────────────────────────────────────── */
 .navbar {
@@ -235,7 +235,7 @@ main .btn.btn-primary:hover {
 .btn-cover:hover {
   background: var(--color-ink);
   border-color: var(--color-ink);
-  color: var(--color-cover-ink);
+  color: var(--color-paper);
 }
 .btn-cover-ghost {
   background: transparent;
@@ -716,7 +716,7 @@ main .btn.btn-primary:hover {
   color: var(--color-cover-ink);
 }
 .access-card.current .status-label::before {
-  background: var(--color-ochre);
+  background: var(--color-signal);
 }
 .access-card.current .btn {
   background: var(--color-cover-ink);
@@ -726,7 +726,7 @@ main .btn.btn-primary:hover {
 .access-card.current .btn:hover {
   background: var(--color-ink);
   border-color: var(--color-ink);
-  color: var(--color-cover-ink);
+  color: var(--color-paper);
 }
 .access-card.is-archived {
   background: var(--color-paper-2);
@@ -1135,7 +1135,7 @@ div.sourceCode code {
   border-color: var(--color-rule-2) !important;
 }
 .code-with-copy:hover .code-copy-button {
-  color: var(--color-ochre) !important;
+  color: color-mix(in oklch, var(--color-paper) 65%, var(--color-cover)) !important;
 }
 table {
   width: 100%;
@@ -1173,7 +1173,7 @@ table tbody tr:hover {
   border-top-color: var(--color-accent);
 }
 .callout.callout-warning {
-  border-top-color: var(--color-ochre);
+  border-top-color: var(--color-signal);
 }
 .callout.callout-important {
   border-top-color: var(--color-cover);

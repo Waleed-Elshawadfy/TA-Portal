@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="COURSE course packet cover">
-  <rect width="640" height="360" fill="#F3F0E7"/>
-  <g stroke="#D5CEC0" stroke-width="1" fill="none">
+  <rect width="640" height="360" fill="#EAF1F7"/>
+  <g stroke="#C5D4E1" stroke-width="1" fill="none">
     <path d="M236 0V360M276 0V360M316 0V360M356 0V360M396 0V360M436 0V360M476 0V360M516 0V360M556 0V360M596 0V360"/>
     <path d="M196 40H640M196 80H640M196 120H640M196 160H640M196 200H640M196 240H640M196 280H640M196 320H640"/>
   </g>
-  <rect width="196" height="360" fill="#C53F2A"/>
-  <rect x="12" y="12" width="172" height="336" fill="none" stroke="#FFF8EC" stroke-opacity=".38"/>
-  <text x="98" y="206" fill="#FFF8EC" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="2" text-anchor="middle" transform="rotate(-90 98 206)">COURSE PACKET</text>
-  <path d="M236 104H592" stroke="#191917" stroke-width="1" stroke-dasharray="7 7" opacity=".55"/>
-  <path d="M236 252 C 248 252, 256 220, 276 206 S 316 186, 344 194 S 382 236, 412 226 S 456 180, 486 166 S 536 154, 592 166" fill="none" stroke="#0E5C4A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M236 78H592" stroke="#191917" stroke-width="1"/>
-  <text x="236" y="62" fill="#191917" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">COURSE CODE</text>
-  <text x="236" y="298" fill="#6D675C" font-family="monospace" font-size="11" letter-spacing="1">TUTORIALS · ASSIGNMENTS · COURSE NOTES</text>
-  <rect x="560" y="304" width="32" height="32" fill="#E8B84A"/>
+  <rect width="196" height="360" fill="#9EC9E4"/>
+  <rect x="12" y="12" width="172" height="336" fill="none" stroke="#0E1E2B" stroke-opacity=".38"/>
+  <text x="98" y="206" fill="#0E1E2B" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="2" text-anchor="middle" transform="rotate(-90 98 206)">COURSE PACKET</text>
+  <path d="M236 104H592" stroke="#101D2A" stroke-width="1" stroke-dasharray="7 7" opacity=".55"/>
+  <path d="M236 252 C 248 252, 256 220, 276 206 S 316 186, 344 194 S 382 236, 412 226 S 456 180, 486 166 S 536 154, 592 166" fill="none" stroke="#17556E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M236 78H592" stroke="#101D2A" stroke-width="1"/>
+  <text x="236" y="62" fill="#101D2A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">COURSE CODE</text>
+  <text x="236" y="298" fill="#566B7C" font-family="monospace" font-size="11" letter-spacing="1">TUTORIALS · ASSIGNMENTS · COURSE NOTES</text>
+  <rect x="560" y="304" width="32" height="32" fill="#1D5578"/>
 </svg>

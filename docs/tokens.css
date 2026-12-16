@@ -1,4 +1,4 @@
-/* Course Packet design tokens — paper, ink, cover colour, type, spacing */
+/* Course Packet design tokens — blue paper, navy ink, cover colour, type, spacing */
 @font-face {
   font-family: "Alexandria";
   font-style: normal;
@@ -42,25 +42,24 @@
 
 :root {
   /* Paper & ink */
-  --color-paper: #f3f0e7;
-  --color-paper-2: #eae4d7;
-  --color-paper-3: #e0d7c6;
-  --color-ink: #191917;
-  --color-ink-2: #403c35;
-  --color-muted: #6d675c;
-  --color-rule: #d5cec0;
-  --color-rule-2: #b8ae9d;
+  --color-paper: #f8f8f8;
+  --color-paper-2: #ffffff;
+  --color-paper-3: #ffffff;
+  --color-ink: #101d2a;
+  --color-ink-2: #2b3d4d;
+  --color-muted: #566b7c;
+  --color-rule: #c5d4e1;
+  --color-rule-2: #a5b9cb;
 
   /* Cover & signal */
-  --color-cover: #c53f2a;
-  --color-cover-deep: #a93322;
-  --color-cover-text: #a93322;
-  --color-cover-ink: #fff8ec;
-  --color-accent: #0e5c4a;
-  --color-accent-2: #2e8b72;
-  --color-ochre: #e8b84a;
-  --color-archive: #7b7466;
-  --color-focus: #0e5c4a;
+  --color-cover: #9ec9e4;
+  --color-cover-deep: #2b6f8e;
+  --color-cover-text: #1d5578;
+  --color-cover-ink: #0e1e2b;
+  --color-accent: #17556e;
+  --color-signal: #1d5578;
+  --color-archive: #546575;
+  --color-focus: #17556e;
 
   /* Type */
   --font-display: "Alexandria", "Helvetica Neue", Arial, sans-serif;
@@ -122,23 +121,22 @@
 }
 
 body.quarto-dark {
-  --color-paper: #171613;
-  --color-paper-2: #211f1a;
-  --color-paper-3: #2b2822;
-  --color-ink: #f3eadb;
-  --color-ink-2: #d8cfbf;
-  --color-muted: #a69c8c;
-  --color-rule: #3b362d;
-  --color-rule-2: #544d40;
-  --color-cover: #e05a3f;
-  --color-cover-deep: #c74830;
-  --color-cover-text: #f08a6e;
-  --color-cover-ink: #1a1511;
-  --color-accent: #8ccdb8;
-  --color-accent-2: #5fb79d;
-  --color-ochre: #f0c565;
-  --color-archive: #938a79;
-  --color-focus: #8ccdb8;
+  --color-paper: #0e1620;
+  --color-paper-2: #16212c;
+  --color-paper-3: #1e2b38;
+  --color-ink: #e7eff7;
+  --color-ink-2: #c3d2df;
+  --color-muted: #93a7b8;
+  --color-rule: #27384a;
+  --color-rule-2: #3a4f63;
+  --color-cover: #8fc4e0;
+  --color-cover-deep: #a9d2e8;
+  --color-cover-text: #8fc6e4;
+  --color-cover-ink: #0b1826;
+  --color-accent: #8ecae6;
+  --color-signal: #a9d2e8;
+  --color-archive: #8496a6;
+  --color-focus: #8ecae6;
   --shadow-sheet: 0 28px 70px -44px rgb(0 0 0 / 0.8);
   --shadow-lift: 0 14px 30px -24px rgb(0 0 0 / 0.7);
 }

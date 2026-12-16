@@ -65,8 +65,8 @@ a {
 }
 
 a:hover {
-  color: var(--color-cover);
-  text-decoration-color: var(--color-cover);
+  color: var(--color-cover-deep);
+  text-decoration-color: var(--color-cover-deep);
 }
 
 /* Focus ring */
@@ -109,7 +109,7 @@ video {
   border: 3px solid var(--color-paper-2);
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-cover);
+  background: var(--color-cover-deep);
 }
 
 @media (prefers-reduced-motion: reduce) {
