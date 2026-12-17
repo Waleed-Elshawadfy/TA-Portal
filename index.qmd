@@ -1,6 +1,6 @@
 ---
 pagetitle: "Waleed Elshawadfy | TA Portal"
-description: "Tutorials, assignment, and course notes for the courses I teach."
+description: "Tutorials, assignment briefs, and course notes for the courses I teach."
 toc: false
 sidebar: false
 page-layout: full
@@ -34,7 +34,7 @@ listing:
 <a class="btn btn-cover" href="2026-2027/fall/index.qmd">Open fall packet <span aria-hidden="true">→</span></a>
 <a class="btn btn-cover-ghost" href="archive/index.qmd">Past packets</a>
 </div>
-<p class="cover-foot">Tutorials, assignment, and course notes for the courses I teach.</p>
+<p class="cover-foot">Tutorials, assignment briefs, and course notes for the courses I teach.</p>
 </div>
 
 <div class="packet-contents">
