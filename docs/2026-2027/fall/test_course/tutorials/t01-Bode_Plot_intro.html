@@ -55,6 +55,8 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../../site_libs/bootstrap/bootstrap-7258757d33cc618ef6cda1418e929815.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../../../../site_libs/bootstrap/bootstrap-dark-006bbd719c5caa968becf6a52c0615ab.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <link href="../../../../site_libs/bootstrap/bootstrap-7258757d33cc618ef6cda1418e929815.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script src="../../../../site_libs/quarto-contrib/videojs/video.min.js"></script>
+<link href="../../../../site_libs/quarto-contrib/videojs/video-js.css" rel="stylesheet">
 <script src="../../../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../../../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../../../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -530,9 +532,7 @@ Figure&nbsp;1: Bode Plot Example
 <div id="vid-gain-phase" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-vid figure">
 <div aria-describedby="vid-gain-phase-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<video controls="" width="600">
-    <source src="assets/videos/gainandphase.mp4">
-</video>
+<div class="quarto-video"><video id="video_shortcode_videojs_video1" width="600" class="video-js vjs-default-skin vjs-big-play-centered " controls="" preload="auto" data-setup="{}" title=""><source src="assets/videos/gainandphase.mp4"></video></div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-vid" id="vid-gain-phase-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Video&nbsp;1: Gain and Phase plots overlaid
@@ -551,9 +551,7 @@ Video&nbsp;1: Gain and Phase plots overlaid
 <div id="vid-gain-first" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-vid figure">
 <div aria-describedby="vid-gain-first-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<video controls="" width="600">
-    <source src="assets/media/videos/animations/1080p60/gain.mp4">
-</video>
+<div class="quarto-video"><video id="video_shortcode_videojs_video2" width="600" class="video-js vjs-default-skin vjs-big-play-centered " controls="" preload="auto" data-setup="{}" title=""><source src="assets/media/videos/animations/1080p60/gain.mp4"></video></div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-vid" id="vid-gain-first-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Video&nbsp;2: Gain: amplitude ratio
@@ -1140,6 +1138,8 @@ Video&nbsp;2: Gain: amplitude ratio
     </div>
   </div>
 </footer>
+<script>videojs(video_shortcode_videojs_video1);</script>
+<script>videojs(video_shortcode_videojs_video2);</script>
 <script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
 (function() {
   let previousOnload = window.onload;

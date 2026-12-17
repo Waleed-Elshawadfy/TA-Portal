@@ -1478,3 +1478,9 @@ table tbody tr:hover {
     text-align: center;
   }
 }
+
+.quarto-video {
+  display: flex;
+  justify-content: center;
+}
+
