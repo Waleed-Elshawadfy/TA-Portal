@@ -1484,3 +1484,7 @@ table tbody tr:hover {
   justify-content: center;
 }
 
+.quarto-video video.video-js {
+  width: 600px;
+  max-width: 100%;
+}
