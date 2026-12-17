@@ -1479,12 +1479,19 @@ table tbody tr:hover {
   }
 }
 
+/* Let the content column shrink on phones instead of the video forcing a 600px min-width. */
+main.content {
+  min-width: 0;
+}
+
 .quarto-video {
   display: flex;
   justify-content: center;
+  max-width: 100%;
 }
 
 .quarto-video video.video-js {
-  width: 600px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
 }
