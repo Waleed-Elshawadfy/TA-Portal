@@ -17,7 +17,7 @@ An example of a Bode plot is shown in @fig-bode-example. This Bode Plot shows th
 
 :::{#vid-gain-phase}
 
-{{< video assets/videos/gainandphase.mp4 width="600" >}}
+{{< video assets/videos/gainandphase.mp4 >}}
 
 Gain and Phase plots overlaid
 :::
@@ -35,7 +35,7 @@ Where $A_g$ is the amplitude of the output signal after amplification and $A_o$ 
 
 :::{#vid-gain-first}
 
-{{< video assets/media/videos/animations/1080p60/gain.mp4 width="600" >}}
+{{< video assets/media/videos/animations/1080p60/gain.mp4 >}}
 
 Gain: amplitude ratio
 :::
