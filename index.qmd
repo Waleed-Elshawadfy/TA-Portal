@@ -1,6 +1,6 @@
 ---
 pagetitle: "Waleed Elshawadfy | TA Portal"
-description: "Tutorials, assignment briefs, and course notes for the courses I teach."
+description: "Tutorials, assignment, and course notes for the courses I teach."
 toc: false
 sidebar: false
 page-layout: full
