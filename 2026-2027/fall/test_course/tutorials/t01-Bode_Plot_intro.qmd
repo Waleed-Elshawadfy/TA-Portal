@@ -40,5 +40,15 @@ Where $A_g$ is the amplitude of the output signal after amplification and $A_o$ 
 Gain: amplitude ratio
 :::
 
+### Phase
 
+**Phase** describes the shift in time between the input and output signals. It is measured in degrees (°) or radians (rad). A phase shift of 0° means that the input and output signals are perfectly aligned, while a phase shift of 180° means that the output signal is inverted compared to the input signal.
 
+ 
+:::{#vid-phase}
+
+{{< video assets/media/videos/animations/1080p60/phase.mp4 >}}
+
+Phase shift: time difference between input and output
+
+:::

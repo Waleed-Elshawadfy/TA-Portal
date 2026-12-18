@@ -1,0 +1,6 @@
+# This file records the segment order used by Manim.
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/media/videos/animations/1080p60/partial_movie_files/phase/90f73d22b03055de49a97ddcde22e00704e0b4d240ba60a8794384db6dd6e2f3.mp4'
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/media/videos/animations/1080p60/partial_movie_files/phase/cc109136c30b8f2314b8b7941ee538b2964722bbe40cbda954cfe47a0cc6f6f8.mp4'
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/media/videos/animations/1080p60/partial_movie_files/phase/b658f898e8ef3efccb5a37a6b9ccfb626aec8da7d3e25a0127fb14a8d268fef7.mp4'
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/media/videos/animations/1080p60/partial_movie_files/phase/8f1f1a2affcceca601eec46a852f08d4e45848a89c4ef7e0b2bbc1b6a2c06446.mp4'
+file 'file:/media/waleed/Data/StudyingData/College/TA/TA Portal/media/videos/animations/1080p60/partial_movie_files/phase/41299c8940e08d6d12af7f00ea1fb1329953fffea5e130ccc6f7b75eb2768fda.mp4'
